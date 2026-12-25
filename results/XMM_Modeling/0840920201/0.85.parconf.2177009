@@ -1,0 +1,7 @@
+
+constant(Isis_Active_Dataset)*((tbabs(1))*(tbabs(2))*(TBpcf(2)*powerlaw(1)+pexmon(1)+gaussian(1)+bbody(1)+laor(1)))
+
+TRIES   PAR#      P_VALUE        P_MIN        P_MAX  TIME 
+
+ chi^2 = 2.8805e+03,  DoF =   198, time = Thu Jul 31 14:24:52 2025  (./0.85.parpar.2177009)
+ 

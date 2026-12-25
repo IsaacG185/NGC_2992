@@ -1,0 +1,6 @@
+
+constant(Isis_Active_Dataset)*((tbabs(1))*(tbabs(2))*(TBpcf(2)*powerlaw(1)+pexmon(1)+gaussian(1)+bbody(1)+laor(1)))
+
+TRIES   PAR#      P_VALUE        P_MIN        P_MAX  TIME 
+    1     17   3.1967e-05   2.4610e-05   3.9327e-05  Thu Jul 31 14:27:09 2025
+    1     22   6.5500e-05   4.4257e-05   8.7211e-05  Thu Jul 31 14:27:35 2025

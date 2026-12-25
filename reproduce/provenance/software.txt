@@ -1,0 +1,23 @@
+Fri Dec 25 12:59:51 PM CST 2026
+Linux 5.14.0-687.53.1.el9_8.x86_64
+/man1/PACKAGES/heasoft-6.32
+/man1/PACKAGES/heasoft-6.33.2
+/man1/PACKAGES/heasoft-6.34
+/man1/PACKAGES/heasoft-6.34_jan25
+/man1/PACKAGES/heasoft-6.34_oct24
+/man1/PACKAGES/heasoft-6.35.2
+/man1/PACKAGES/heasoft-6.36
+/man1/PACKAGES/heasoft-6.36src.tar.gz
+/man1/PACKAGES/isis
+/man1/PACKAGES/isis_script_devel
+/man1/PACKAGES/isisscripts
+/man1/PACKAGES/isis.tar.gz
+/man1/PACKAGES/xmmsas/xmmsas_22.1.0-a8f2c2afa-20250304
+
+Setup files available:
+/faculty/mnowak/.load_xspec_bash_32
+/faculty/mnowak/.load_xspec_bash_32.1
+/faculty/mnowak/.load_xspec_bash_33.2
+/faculty/mnowak/.load_xspec_bash_34
+/faculty/mnowak/.load_xspec_bash_35.2
+/faculty/mnowak/.load_xspec_bash_36

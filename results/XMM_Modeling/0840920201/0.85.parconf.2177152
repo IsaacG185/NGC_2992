@@ -1,0 +1,58 @@
+
+constant(Isis_Active_Dataset)*((tbabs(1))*(tbabs(2))*(TBpcf(2)*powerlaw(1)+pexmon(1)+gaussian(1)+bbody(1)+laor(1)))
+
+TRIES   PAR#      P_VALUE        P_MIN        P_MAX  TIME 
+
+ chi^2 = 2.7043e+03,  DoF =   198, time = Thu Jul 31 14:25:01 2025  (./0.85.parpar.2177152)
+ 
+
+ chi^2 = 2.6231e+03,  DoF =   198, time = Thu Jul 31 14:25:04 2025  (./0.85.parpar.2177152)
+ 
+
+ chi^2 = 2.5464e+03,  DoF =   198, time = Thu Jul 31 14:25:07 2025  (./0.85.parpar.2177152)
+ 
+
+ chi^2 = 2.4740e+03,  DoF =   198, time = Thu Jul 31 14:25:13 2025  (./0.85.parpar.2177152)
+ 
+
+ chi^2 = 2.4058e+03,  DoF =   198, time = Thu Jul 31 14:25:15 2025  (./0.85.parpar.2177152)
+ 
+
+ chi^2 = 2.3417e+03,  DoF =   198, time = Thu Jul 31 14:25:18 2025  (./0.85.parpar.2177152)
+ 
+
+ chi^2 = 2.2816e+03,  DoF =   198, time = Thu Jul 31 14:25:20 2025  (./0.85.parpar.2177152)
+ 
+
+ chi^2 = 2.2254e+03,  DoF =   198, time = Thu Jul 31 14:25:22 2025  (./0.85.parpar.2177152)
+ 
+
+ chi^2 = 2.1731e+03,  DoF =   198, time = Thu Jul 31 14:25:28 2025  (./0.85.parpar.2177152)
+ 
+
+ chi^2 = 2.1245e+03,  DoF =   198, time = Thu Jul 31 14:25:30 2025  (./0.85.parpar.2177152)
+ 
+
+ chi^2 = 2.0796e+03,  DoF =   198, time = Thu Jul 31 14:25:34 2025  (./0.85.parpar.2177152)
+ 
+
+ chi^2 = 2.0383e+03,  DoF =   198, time = Thu Jul 31 14:25:36 2025  (./0.85.parpar.2177152)
+ 
+
+ chi^2 = 2.0005e+03,  DoF =   198, time = Thu Jul 31 14:25:41 2025  (./0.85.parpar.2177152)
+ 
+
+ chi^2 = 1.9662e+03,  DoF =   198, time = Thu Jul 31 14:25:44 2025  (./0.85.parpar.2177152)
+ 
+
+ chi^2 = 1.9352e+03,  DoF =   198, time = Thu Jul 31 14:25:47 2025  (./0.85.parpar.2177152)
+ 
+
+ chi^2 = 1.9076e+03,  DoF =   198, time = Thu Jul 31 14:25:49 2025  (./0.85.parpar.2177152)
+ 
+
+ chi^2 = 1.8832e+03,  DoF =   198, time = Thu Jul 31 14:25:53 2025  (./0.85.parpar.2177152)
+ 
+
+ chi^2 = 1.8620e+03,  DoF =   198, time = Thu Jul 31 14:25:55 2025  (./0.85.parpar.2177152)
+ 

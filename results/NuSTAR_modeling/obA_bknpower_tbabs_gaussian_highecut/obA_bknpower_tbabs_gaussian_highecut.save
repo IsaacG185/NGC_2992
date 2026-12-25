@@ -1,0 +1,14 @@
+constant(Isis_Active_Dataset)*((bknpower(1)*highecut(1))+gaussian(1))*tbabs(1)
+ idx  param             tie-to  freeze         value         min         max
+  1  constant(1).factor     0     1                1           0       1e+10  
+  2  bknpower(1).norm       0     0        0.0240654  0.02314402  0.02507413  
+  3  bknpower(1).PhoIndx1   0     0         1.708945    1.692061    1.726806  
+  4  bknpower(1).BreakE     0     0          11.9317    10.50387    12.98697  keV
+  5  bknpower(1).PhoIndx2   0     0          1.58679    1.519999    1.623775  
+  6  highecut(1).cutoffE    0     0         16.36557    13.94145    17.70339  keV
+  7  highecut(1).foldE      0     0         133.1098    102.3331      167.25  keV
+  8  gaussian(1).norm       0     0     0.0001566847  0.0001418717  0.000173001  
+  9  gaussian(1).LineE      0     0         6.348109    6.323099    6.372999  keV
+ 10  gaussian(1).Sigma      0     0        0.2813142   0.2347758   0.3285998  keV
+ 11  tbabs(1).nH            0     0         1.495159    1.160096    1.833585  10^22
+ 12  constant(2).factor     0     0        0.9892442   0.9850732   0.9935256  

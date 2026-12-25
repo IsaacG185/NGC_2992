@@ -1,0 +1,29 @@
+constant(Isis_Active_Dataset)*((tbabs(1))*(tbabs(2))*(TBpcf(2)*powerlaw(1)+pexmon(1)+gaussian(1)+bbody(1)+laor(1)))
+ idx  param             tie-to  freeze         value         min         max
+  1  constant(1).factor     0     1                1           0       1e+10  
+  2  tbabs(1).nH            0     0        0.3695342   0.3647307   0.3744422  10^22
+  3  tbabs(2).nH            0     1              0.4           0      100000  10^22
+  4  TBpcf(2).nH            0     0         1.391788    1.318399    1.470703  10^22
+  5  TBpcf(2).pcf           0     1             0.25           0           1  
+  6  TBpcf(2).redshift      0     1                0           0          10  
+  7  powerlaw(1).norm       0     0       0.01288717  0.01272872   0.0130463  
+  8  powerlaw(1).PhoIndex   0     0              1.6         1.6    1.601453  
+  9  pexmon(1).norm         0     0      0.003112118  0.002966897  0.003258564  
+ 10  pexmon(1).PhoIndex     0     1              1.2         1.1         2.5  
+ 11  pexmon(1).foldE        0     1             1000           1     1000000  keV
+ 12  pexmon(1).rel_refl     0     1               -1    -1000000     1000000  
+ 13  pexmon(1).redshift     0     1           0.0077           0           4  
+ 14  pexmon(1).abund        0     1                1           0     1000000  
+ 15  pexmon(1).Fe_abund     0     1                1           0         100  
+ 16  pexmon(1).Incl         0     1               45           0          85  deg
+ 17  gaussian(1).norm       0     0     6.126482e-05  5.405678e-05  6.846018e-05  
+ 18  gaussian(1).LineE      0     0         1.704637    1.689721    1.714165  keV
+ 19  gaussian(1).Sigma      0     1            0.001           0          10  keV
+ 20  bbody(1).norm          0     0     0.0001445088  0.0001372503  0.0001518416  
+ 21  bbody(1).kT            0     1              1.1        0.01         100  keV
+ 22  laor(1).norm           0     0     2.904124e-05  1.07092e-05  4.735359e-05  
+ 23  laor(1).lineE          0     0                7    6.326449           7  keV
+ 24  laor(1).Index          0     1                3         -10          10  
+ 25  laor(1).Rin_G          0     1            1.235       1.235         400  
+ 26  laor(1).Rout_G         0     1              400       1.235         400  
+ 27  laor(1).Incl           0     1               45           0          90  deg

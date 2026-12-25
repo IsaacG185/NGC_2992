@@ -1,0 +1,6 @@
+
+constant(Isis_Active_Dataset)*((bknpower(1)*highecut(1))+gaussian(1)+laor(1))*tbabs(1)
+
+TRIES   PAR#      P_VALUE        P_MIN        P_MAX  TIME 
+    1      6   1.0000e+01   1.0000e+01   2.3228e+01  Wed Jul  9 15:21:09 2025
+    1      6   1.6366e+01   1.0000e+01   1.6764e+01  Wed Jul  9 15:22:07 2025

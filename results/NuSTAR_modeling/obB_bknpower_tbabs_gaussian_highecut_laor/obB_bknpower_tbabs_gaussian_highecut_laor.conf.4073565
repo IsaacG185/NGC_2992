@@ -1,0 +1,8 @@
+
+constant(Isis_Active_Dataset)*((bknpower(1)*highecut(1))+gaussian(1)+laor(1))*tbabs(1)
+
+TRIES   PAR#      P_VALUE        P_MIN        P_MAX  TIME 
+
+ chi^2 = 4.6033e+02,  DoF =   460, time = Wed Jul  9 15:35:43 2025  (./obB_bknpower_tbabs_gaussian_highecut_laor.par.4073565)
+ 
+    1      6   1.4996e+01   1.0000e+01   7.0000e+01  Wed Jul  9 15:36:17 2025

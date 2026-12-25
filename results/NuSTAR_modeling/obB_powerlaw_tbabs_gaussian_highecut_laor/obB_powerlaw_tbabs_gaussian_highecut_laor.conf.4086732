@@ -1,0 +1,7 @@
+
+constant(Isis_Active_Dataset)*((powerlaw(1)*highecut(1))+gaussian(1)+laor(1))*tbabs(1)
+
+TRIES   PAR#      P_VALUE        P_MIN        P_MAX  TIME 
+
+ chi^2 = 4.6099e+02,  DoF =   462, time = Wed Jul  9 15:52:07 2025  (./obB_powerlaw_tbabs_gaussian_highecut_laor.par.4086732)
+ 

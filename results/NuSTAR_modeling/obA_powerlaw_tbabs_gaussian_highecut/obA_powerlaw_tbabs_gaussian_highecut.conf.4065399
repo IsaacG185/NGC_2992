@@ -1,0 +1,6 @@
+
+constant(Isis_Active_Dataset)*((powerlaw(1)*highecut(1))+gaussian(1))*tbabs(1)
+
+TRIES   PAR#      P_VALUE        P_MIN        P_MAX  TIME 
+    1      9   1.6857e+00   1.3201e+00   2.0460e+00  Wed Jul  9 15:25:17 2025
+    1      9   1.0193e+00   5.1942e-01   1.4491e+00  Wed Jul  9 15:25:22 2025

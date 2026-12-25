@@ -1,0 +1,12 @@
+constant(Isis_Active_Dataset)*((powerlaw(1)*highecut(1))+gaussian(1))*tbabs(1)
+ idx  param             tie-to  freeze         value         min         max
+  1  constant(3).factor     0     1                1           0       1e+10  
+  2  powerlaw(1).norm       0     0       0.01771906  0.01583556  0.01980151  
+  3  powerlaw(1).PhoIndex   0     0         1.726207    1.678305    1.768821  
+  4  highecut(1).cutoffE    0     0               10          10          70  keV
+  5  highecut(1).foldE      0     0         500.3384    214.7047        1000  keV
+  6  gaussian(1).norm       0     0      9.58091e-05  6.565957e-05  0.000134117  
+  7  gaussian(1).LineE      0     0          6.18809    6.072968    6.304088  keV
+  8  gaussian(1).Sigma      0     0        0.3107766   0.1698722    0.459942  keV
+  9  tbabs(1).nH            0     0         1.074675  0.07716537    2.044607  10^22
+ 10  constant(4).factor     0     0        0.9828954   0.9694913   0.9967588  

@@ -1,0 +1,6 @@
+
+constant(Isis_Active_Dataset)*(cutoffpl(1)+pexmon(1)+laor(1))*tbabs(1)
+
+TRIES   PAR#      P_VALUE        P_MIN        P_MAX  TIME 
+    1      6   1.2000e+00   1.2000e+00   1.2040e+00  Fri Jul 11 11:47:39 2025
+    1      5   1.0632e-02   1.0454e-02   1.0810e-02  Fri Jul 11 11:48:14 2025

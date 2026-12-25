@@ -1,0 +1,8 @@
+
+constant(Isis_Active_Dataset)*(cutoffpl(1)+pexmon(1)+laor(1))*tbabs(1)
+
+TRIES   PAR#      P_VALUE        P_MIN        P_MAX  TIME 
+
+ chi^2 = 5.8863e+02,  DoF =   574, time = Fri Jul 11 11:48:03 2025  (./obA_cutoffpl_pexmon_tbabs_laor.par.1967572)
+ 
+    1     14   6.5973e+00   6.4166e+00   6.7773e+00  Fri Jul 11 11:48:21 2025
