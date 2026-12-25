@@ -1,0 +1,425 @@
+SIMPLE  =                    T / file does conform to FITS standard             BITPIX  =                    8 / number of bits per data pixel                  NAXIS   =                    0 / number of data axes                            EXTEND  =                    T / FITS dataset may contain extensions            XPROC0  = 'evselect table=f_events.fits filteredset=filtered.fits withfiltered&'CONTINUE  'set=no keepfilteroutput=no flagcolumn=EVFLAG flagbit=-1 destruct=ye&'CONTINUE  's dssblock='''' expression=''(PI in [400:1746])'' filtertype=expres&'CONTINUE  'sion cleandss=no updateexposure=yes filterexposure=yes writedss=yes&'CONTINUE  ' blockstocopy='''' attributestocopy='''' energycolumn=PHA zcolumn=W&'CONTINUE  'EIGHT zerrorcolumn=EWEIGHT withzerrorcolumn=no withzcolumn=no ignor&'CONTINUE  'elegallimits=no imageset=image.fits xcolumn=RAWX ycolumn=RAWY ximag&'CONTINUE  'ebinsize=1 yimagebinsize=1 squarepixels=no ximagesize=600 yimagesiz&'CONTINUE  'e=600 imagebinning=imageSize ximagemin=1 ximagemax=640 withxranges=&'CONTINUE  'no yimagemin=1 yimagemax=640 withyranges=no imagedatatype=Real64 wi&'CONTINUE  'thimagedatatype=no raimagecenter=0 decimagecenter=0 withcelestialce&'CONTINUE  'nter=no withimageset=no spectrumset=spectrum.fits spectralbinsize=5&'CONTINUE  ' specchannelmin=0 specchannelmax=11999 withspecranges=no nonStandar&'CONTINUE  'dSpec=no withspectrumset=no rateset=B_400_1746.lc timecolumn=TIME t&'CONTINUE  'imebinsize=100 timemin=0 timemax=1000 withtimeranges=no maketimecol&'CONTINUE  'umn=yes makeratecolumn=yes withrateset=yes histogramset=histo.fits &'CONTINUE  'histogramcolumn=TIME histogrambinsize=1 histogrammin=0 histogrammax&'CONTINUE  '=1000 withhistoranges=no withhistogramset=no # (evselect-3.71.3) [2&'CONTINUE  '2.1.0-a8f2c2afa-20250304]'                                           XDAL0   = 'B_400_1746.lc 2025-07-24T22:02:50.000 Create evselect (evselect-3.7&'CONTINUE  '1.3) [22.1.0-a8f2c2afa-20250304] High SAS_MEMORY_MODEL= SAS_ROWS= S&'CONTINUE  'AS_ZERO_ROWS= SAS_COLUMN_WISE= '                                     CREATOR = 'evselect (evselect-3.71.3) [22.1.0-a8f2c2afa-20250304]&'             CONTINUE  ''                   / name of code that generated this file          DATE    = '2025-07-24T22:02:50.000' / creation date                             ORIGIN  = 'Leicester/SSC'      / origin of FITS file                            ODSVER  = '17.0    '           / ODS version                                    DPSCORRF= 'VALID   '           / DPS valid computation                          ODSCHAIN= 'S2KO    '           / Processing Chain                               FILTER  = 'Medium  '           / Filter ID                                      FRMTIME =                    6 / [ms] Frame Time, nearest integer               TELESCOP= 'XMM     '           / Telescope (mission) name                       INSTRUME= 'EPN     '           / Instrument name                                REVOLUT =                 3555 / XMM revolution number                          OBS_MODE= 'POINTING'           / Observation mode (pointing or slew)            OBS_ID  = '0840920201'         / Observation identifier                         EXP_ID  = '0840920201001'      / Exposure identifier                            EXPIDSTR= 'S001    '           / Exposure identifier (Xnnn)                     CONTENT = 'EPIC IMAGING MODE SINGLE CCD INTERMEDIATE EVENT LIST&'               CONTINUE  ''                   / Content of file                                DATAMODE= 'IMAGING '           / Instrument mode (IMAGING, TIMING, BURST, etc.) SUBMODE = 'PrimeSmallWindow'   / Guest Observer mode                            OBJECT  = 'NGC 2992'           / Name of observed object                        DATE-OBS= '2019-05-07T21:24:36' / Start Time (UTC) of exposure                  DATE-END= '2019-05-09T10:11:56' / End Time (UTC) of exposure                    DATE_OBS= '2019-05-07T21:15:32.000' / Date observations were made               DATE_END= '2019-05-09T10:15:51.000' / Date observations ended                   DURATION= 1.33219000000000E+05 / [s] Duration of observation                    TIMESYS = 'TT      '           / XMM time will be TT (Terrestial Time)          MJDREF  = 5.08140000000000E+04 / [d] 1998-01-01T00:00:00 (TT) expressed in MJD (TIMEZERO=                    0 / Clock correction (if not zero)                 TIMEUNIT= 's       '           / All times in s unless specified otherwise      CLOCKAPP=                    T / Clock correction applied                       TIMEREF = 'LOCAL   '           / Reference location of photon arrival times     TASSIGN = 'SATELLITE'          / Location of time assignment                    OBSERVER= 'Dr Andrea Marinucci' / Name of PI                                    RA_OBJ  = 1.46425209000000E+02 / [deg] Ra of the observed object                DEC_OBJ = -1.43263834000000E+01 / [deg] Dec of the observed object              RA_NOM  = 1.46425209000000E+02 / [deg] Ra of boresight                          DEC_NOM = -1.43263834000000E+01 / [deg] Dec of boresight                        SRCPOS  =                  191 / [pixel] Assumed RAWY source position for fast mSRCPOSX = 3.76045507751319E+01 / [pixel] real-valued RAWX source position       SRCPOSY = 1.91037770926029E+02 / [pixel] real-valued RAWY source position       CCDSRC  =                    4 / CCDnr of source position                       EXPSTART= '2019-05-07T21:24:36' / Start Time (UTC) of exposure                  EXPSTOP = '2019-05-09T10:11:56' / End Time (UTC) of exposure                    OBSSTART= '2019-05-07T21:15:32.000' / Date observation was started              OBSSTOP = '2019-05-09T10:15:51.000' / Date observation was stopped              ATT_SRC = 'AHF     '           / Source of attitude data (AHF|RAF|THF)          ORB_RCNS=                    T / Reconstructed orbit data used?                 TFIT_RPD=                    F / Recalculated signal propagation delays?        TFIT_DEG=                    4 / Degree of OBT-MET fit polynomial               TFIT_RMS= 2.76412119071775E-05 / RMS value of OBT-MET polynomial fit            TFIT_PFR= 0.00000000000000E+00 / Fraction of disregarded TCS data points        TFIT_IGH=                    T / Ignored GS handover in TC data?                LONGSTRN= 'OGIP 1.0'                                                            EQUINOX = 2.00000000000000E+03 / Equinox for sky coordinate x/y axes            RADECSYS= 'FK5     '           / World coord. system for this file              REFXCTYP= 'RA---TAN'           / WCS Coord. type: RA tangent plane projection   REFXCRPX=                25921 / WCS axis reference pixel of projected image    REFXCRVL= 1.46435000000000E+02 / [deg] WCS coord. at X axis ref. pixel          REFXCDLT= -1.38888888888889E-05 / [deg/pix] WCS X increment at ref. pixel       REFXLMIN=                    1 / WCS minimum legal QPOE projected image X axis vREFXLMAX=                51840 / WCS maximum legal QPOE projected image X axis vREFXDMIN=                24250 / WCS minimum projected image X axis data value  REFXDMAX=                30697 / WCS maximum projected image X axis data value  REFXCUNI= 'deg     '           / WCS Physical units of X axis                   REFYCTYP= 'DEC--TAN'           / WCS Coord. type: DEC tangent plane projection  REFYCRPX=                25921 / WCS axis reference pixel of projected image    REFYCRVL= -1.43538611111111E+01 / [deg] WCS coord. at Y axis ref. pixel         REFYCDLT= 1.38888888888889E-05 / [deg/pix] WCS Y increment at ref. pixel        REFYLMIN=                    1 / WCS minimum legal QPOE projected image Y axis vREFYLMAX=                51840 / WCS maximum legal QPOE projected image Y axis vREFYDMIN=                22995 / WCS minimum projected image Y axis data value  REFYDMAX=                29487 / WCS maximum projected image Y axis data value  REFYCUNI= 'deg     '           / WCS Physical units of Y axis                   AVRG_PNT= 'MEDIAN  '           / Meaning of PNT values (mean or median)         RA_PNT  = 1.46435000000000E+02 / [deg] Actual (mean) pointing RA of the optical DEC_PNT = -1.43538611111111E+01 / [deg] Actual (mean) pointing Dec of the opticaPA_PNT  = 2.84248352050781E+02 / [deg] Actual (mean) measured position angle of DLMAX   =                    0 / Maximum number of discarded lines              DLMEAN  = 0.00000000000000E+00 / Mean number of discarded lines                 HISTORY Created by evselect (evselect-3.71.3) [22.1.0-a8f2c2afa-20250304] at 202HISTORY 5-07-24T22:02:50                                                        END                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             XTENSION= 'BINTABLE'           / binary table extension                         BITPIX  =                    8 / 8-bit bytes                                    NAXIS   =                    2 / 2-dimensional binary table                     NAXIS1  =                   24 / width of table in bytes                        NAXIS2  =                 1325 / number of rows in table                        PCOUNT  =                    0 / size of special data area                      GCOUNT  =                    1 / one data group (required keyword)              TFIELDS =                    3 / number of fields in each row                   TTYPE1  = 'RATE    '           / The name of this column                        TFORM1  = 'D       '           / data format of field: 8-byte DOUBLE            TUNIT1  = 'count/s '           / physical unit of field                         TTYPE2  = 'ERROR   '           / The name of this column                        TFORM2  = 'D       '           / data format of field: 8-byte DOUBLE            TUNIT2  = 'count/s '           / physical unit of field                         TTYPE3  = 'TIME    '           / The name of this column                        TFORM3  = 'D       '           / data format of field: 8-byte DOUBLE            TUNIT3  = 's       '           / physical unit of field                         EXTNAME = 'RATE    '           / The name of this table                         TELESCOP= 'XMM     '           / Telescope (mission) name                       INSTRUME= 'EPN     '           / Instrument name                                SLCTEXPR= '(PI in [400:1746])' / Filtering expression used by evselect          FILTER  = 'Medium  '           / Filter ID                                      DLMEAN  = 0.00000000000000E+00 / Mean number of discarded lines                 DLMAX   =                    0 / Maximum number of discarded lines              TIMESYS = 'TT      '           / XMM time will be TT (Terrestial Time)          TIMEUNIT= 's       '           / All times in s unless specified otherwise      TIMEREF = 'LOCAL   '           / Reference location of photon arrival times     TASSIGN = 'SATELLITE'          / Location of time assignment                    CLOCKAPP=                    T / Clock correction applied                       MJDREF  = 5.08140000000000E+04 / [d] 1998-01-01T00:00:00 (TT) expressed in MJD (HDUCLASS= 'OGIP    '           / Format conforms to OGIP/GSFC conventions       HDUCLAS1= 'LIGHTCURVE'         / File contains a time-serie                     HDUCLAS2= 'TOTAL   '           / File contains gross rates                      HDUCLAS3= 'RATE    '           / Light curve stored as rates                    HDUVERS1= '1.1.0   '           / Version of format                              TIMEDEL = 1.00000000000000E+02 / Light curve bin size                           TSTART  = 6.73651543821826E+08 / Light curve start time                         TSTOP   = 6.73783983427402E+08 / Light curve end time                           BACKAPP =                    F / Background correction applied?                 DEADAPP =                    F / Dead time correction applied?                  VIGNAPP =                    F / Vignetting correction applied?                 CHANMIN = 0.00000000000000E+00 / Minimum value of the energy column             CHANMAX = 4.09500000000000E+03 / Maximum value of the energy column             CHANTYPE= 'PHA     '           / Name of energy column used                     DSTYP1  = 'CCDNR   '           / data subspace descriptor: name                 DSTYP2  = 'TIME    '           / data subspace descriptor: name                 DSUNI2  = 's       '           / data subspace descriptor: units                DSTYP3  = 'PATTERN '           / data subspace descriptor: name                 DSTYP4  = 'FLAG    '           / data subspace descriptor: name                 DSTYP5  = 'FLAG    '           / data subspace descriptor: name                 DSTYP6  = 'PI      '           / data subspace descriptor: name                 DSUNI6  = 'eV      '           / data subspace descriptor: units                DSVAL1  = '4       '           / data subspace descriptor: value                DSVAL2  = 'TABLE   '           / data subspace descriptor: value                DSREF2  = ':STDGTI04'          / data subspace descriptor: reference            DSVAL3  = ':4      '           / data subspace descriptor: value                DSFORM4 = 'X       '           / data subspace descriptor: data type            DSVAL4  = 'b00xx00000x0xxxxxxxxxxxxxxxxx' / data subspace descriptor: value     DSVAL5  = '0       '           / data subspace descriptor: value                DSVAL6  = '400:1746'           / data subspace descriptor: value                EXPOSURE= 9.26250720100391E+04 / Weighted live time of CCDs in the extraction reEND                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             @ffffff?ÎJR÷Ç^òAÄÄé1˜@×
+=p£×?ÌÇµ øAÄöé1˜@£×
+=p¤?ÎsÁ"Ä ÆAÄ(é1˜@
+=p£×
+?Î¸Që…¸AÄZé1˜@p£×
+=q?Ï£ºŞ¾ÕöAÄŒé1˜@×
+=p£×?Ï?°3©ï¶AÄ¾é1˜@(õÂ\)?Ïu2ÑBIíAÄğé1˜@333333?Î'¡Q‰öAÄ"é1˜@záG®{?ÎX(¤r–AÄTé1˜@\(õÂ\?ÎCeÂLßAÄ†é1˜@\(õÂ\?Îî¾¸í1.AÄ¸é1˜@\(õÂ\?Í”,r©üAÄêé1˜@záG®?Î¼ ~ó‰AÄé1˜@Që…¸R?Îçö]éAÄNé1˜@Â\(õÃ?ÍÚ¾ÉÛ²»AÄ€é1˜@™™™™™š?ÏQÍ¯â AÄ²é1˜@
+=p£×
+?ÎÂštò<AÄäé1˜@®záG®?ÌdKCæ¶¶AÄ‘é1˜@      ?ÎÆõS½ØAÄ‘Hé1˜@=p£×
+=?Í~ß¾[AÄ‘zé1˜@ffffff?Ìèh´ĞAÄ‘¬é1˜@\(õÂ\?Í”,r©üAÄ‘Şé1˜@\(õÂ\?ÌàÌ:‰„ÿAÄ’é1˜@ë…¸Qì?ËÖ‘µÅLñAÄ’Bé1˜@(õÂ\)?Ì €ûC]AÄ’té1˜@Â\(õÃ?ÌsNd+¨AÄ’¦é1˜@™™™™™š?Í>¹“*AÄ’Øé1˜@      ?ÌŸ%Å¿íÚAÄ“
+é1˜@®záG®?ÍÌ®ä|×AÄ“<é1˜@\(õÂ?Í·Š‘DÎxAÄ“né1˜@G®záH?ÌÒBbGYøAÄ“ é1˜@      ?ÌŸ%Å¿íÚAÄ“Òé1˜@áG®zá?Í>œZCAÄ”é1˜@      ?ÌŸ%Å¿íÚAÄ”6é1˜@G®záH?ÌÒBbGYøAÄ”hé1˜@=p£×
+=?ÌÊúµk—AÄ”šé1˜@áG®zá?ÍïÊ@
+è´AÄ”Ìé1˜@p£×
+=q?ÌïNÄ¼›`AÄ”şé1˜@\(õÂ?Íù£¢]AÄ•0é1˜@ÌÌÌÌÌÍ?Ë¿îà¾%AÄ•bé1˜@×
+=p£×?Í7oa4”AÄ•”é1˜@(õÂ\)?Î «ÓÎ’VAÄ•Æé1˜@(õÂ\)?Íp£×
+=qAÄ•øé1˜@záG®?Ëô£¤ICÁAÄ–*é1˜@\(õÂ?Íù£¢]AÄ–\é1˜@¸Që…¸?ÍÓ·«0AÄ–é1˜@ffffff?Ìèh´ĞAÄ–Àé1˜@333333?ÌÃ±0âŠhAÄ–òé1˜@×
+=p£×?Í7oa4”AÄ—$é1˜@™™™™™š?ÌU‰˜fHAÄ—Vé1˜@333333?ÌÃ±0âŠhAÄ—ˆé1˜@(õÂ\)?Íp£×
+=qAÄ—ºé1˜@\(õÂ?Íù£¢]AÄ—ìé1˜@Që…¸R?Í‹e#TAÄ˜é1˜@×
+=p£×?Í7oa4”AÄ˜Pé1˜@áG®zá?Ì‰"ÁjAÄ˜‚é1˜@záG®?Î¼ ~ó‰AÄ˜´é1˜@¸Që…?Íiƒ]ïìAÄ˜æé1˜@…¸Që…?ÌF°iÏ¸AÄ™é1˜@
+=p£×
+?Ì¦x•ÕÖAÄ™Jé1˜@™™™™™š?Í¾˜XL"¼AÄ™|é1˜@
+=p£×
+?Í[=:ñt1AÄ™®é1˜@p£×
+=q?ÎQ>˜"RAÄ™àé1˜@(õÂ\)?Íp£×
+=qAÄšé1˜@p£×
+=q?ÎQ>˜"RAÄšDé1˜@õÂ\(ö?ÍLğ#ĞïòAÄšvé1˜@G®záH?ÌÒBbGYøAÄš¨é1˜@¸Që…¸?Í!Ş¿2†AÄšÚé1˜@\(õÂ\?Ì(õÂ\)AÄ›é1˜@\(õÂ?Íù£¢]AÄ›>é1˜@õÂ\(ö?Îª§ — €AÄ›pé1˜@\(õÂ?Íù£¢]AÄ›¢é1˜@£×
+=p¤?ÎsÁ"Ä ÆAÄ›Ôé1˜@ffffff?Ì0gG/¦½AÄœé1˜@õÂ\(ö?ÍLğ#ĞïòAÄœ8é1˜@ffffff?Ìèh´ĞAÄœjé1˜@×
+=p£×?Í7oa4”AÄœœé1˜@
+=p£×
+?Í[=:ñt1AÄœÎé1˜@záG®?Î¼ ~ó‰AÄ é1˜@záG®?Î¼ ~ó‰AÄ2é1˜@¸Që…¸?ÍÓ·«0AÄdé1˜@™™™™™š?Í¾˜XL"¼AÄ–é1˜@áG®zá?Í>œZCAÄÈé1˜@=p£×
+=?Í~ß¾[AÄúé1˜@™™™™™š?Í>¹“*AÄ,é1˜@ÌÌÌÌÌÍ?Ë¿îà¾%AÄ^é1˜@®záG®?Íªü!~6AÄé1˜@ffffff?Í›B¦İ_AÄÂé1˜@(õÂ\)?Ì¼eÓE[zAÄôé1˜@£×
+=p¤?Íupq¡¤AÄŸ&é1˜@™™™™™š?ÌU‰˜fHAÄŸXé1˜@×
+=p£×?Í7oa4”AÄŸŠé1˜@(õÂ\)?Ì¼eÓE[zAÄŸ¼é1˜@333333?ÌîZm„AÄŸîé1˜@      ?ÌŸ%Å¿íÚAÄ  é1˜@=p£×
+=?ÌÊúµk—AÄ Ré1˜@      ?ÍTˆ0ÔAÄ „é1˜@…¸Që…?Í°{5êfAÄ ¶é1˜@õÂ\(ö?ËŞ<K‰AÄ èé1˜@ÌÌÌÌÌÍ?ÌzkupØÏAÄ¡é1˜@…¸Që…?ÌF°iÏ¸AÄ¡Lé1˜@záG®?Íba*Rd@AÄ¡~é1˜@…¸Që…?Í°{5êfAÄ¡°é1˜@\(õÂ\?Í”,r©üAÄ¡âé1˜@…¸Që…?ÌıÊØu%AÄ¢é1˜@¸Që…¸?Í!Ş¿2†AÄ¢Fé1˜@G®záH?ÌÏ$ŸAÄ¢xé1˜@®záG®?Íªü!~6AÄ¢ªé1˜@\(õÂ\?ÌàÌ:‰„ÿAÄ¢Üé1˜@¸Që…¸?Ìk­>_ÏvAÄ£é1˜@=p£×
+=?Í~ß¾[AÄ£@é1˜@áG®zá?Í>œZCAÄ£ré1˜@G®záH?ÌÒBbGYøAÄ£¤é1˜@¸Që…?Ìµ›+lAÄ£Öé1˜@\(õÂ?ÌNÆ¿U¼AÄ¤é1˜@=p£×
+=?Ì•]5¸éAÄ¤:é1˜@Që…¸R?Ëd¨‚,¦AÄ¤lé1˜@®záG®?ÌdKCæ¶¶AÄ¤é1˜@záG®?Ëô£¤ICÁAÄ¤Ğé1˜@Â\(õÃ?ÌsNd+¨AÄ¥é1˜@Që…¸R?ÌÙˆ8ÚãšAÄ¥4é1˜@¸Që…?Ë>FDĞSHAÄ¥fé1˜@Â\(õÃ?ÌsNd+¨AÄ¥˜é1˜@ffffff?Ìèh´ĞAÄ¥Êé1˜@\(õÂ?ÊÑ¨Âa8AÄ¥üé1˜@¸Që…?Ëü#~¿ÖAÄ¦.é1˜@®záG®?ÌdKCæ¶¶AÄ¦`é1˜@\(õÂ?Ë’qvš°“AÄ¦’é1˜@333333?ÌîZm„AÄ¦Äé1˜@ÌÌÌÌÌÍ?Ë¿îà¾%AÄ¦öé1˜@333333?ÌîZm„AÄ§(é1˜@®záG®?Ë©9…œ8QAÄ§Zé1˜@záG®{?Ëƒ6ñ»Õ/AÄ§Œé1˜@õÂ\(ö?ËŞ<K‰AÄ§¾é1˜@ffffff?Ê²NéäÒÅAÄ§ğé1˜@\(õÂ?ÌNÆ¿U¼AÄ¨"é1˜@záG®{?Ëƒ6ñ»Õ/AÄ¨Té1˜@      ?Ë'$zÿAÄ¨†é1˜@\(õÂ?ÊÑ¨Âa8AÄ¨¸é1˜@áG®zá?ËÏ%ˆ‡}AÄ¨êé1˜@=p£×
+=?Ì•]5¸éAÄ©é1˜@záG®{?Ì?Dnó]AÄ©Né1˜@®záG®?ÌdKCæ¶¶AÄ©€é1˜@=p£×
+=?ÌÊúµk—AÄ©²é1˜@      ?Ëåº:[AÄ©äé1˜@=p£×
+=?Ì•]5¸éAÄªé1˜@áG®zá?Ëîëpõ6AÄªHé1˜@®záG®?ÊéÖ.ÏAÄªzé1˜@záG®{?ÊÂ T¶r£AÄª¬é1˜@\(õÂ?ÊÑ¨Âa8AÄªŞé1˜@G®záH?ÌÏ$ŸAÄ«é1˜@™™™™™š?Ëš’rŸAÄ«Bé1˜@=p£×
+=?ËUT{Ó¦AÄ«té1˜@záG®?Ë6’†,¡AÄ«¦é1˜@p£×
+=q?Êº(Æ(íAÄ«Øé1˜@×
+=p£×?Ë-ø ¿šAÄ¬
+é1˜@õÂ\(ö?ËŞ<K‰AÄ¬<é1˜@p£×
+=q?Ë{–…7AÄ¬né1˜@p£×
+=q?Ì7ÖÕ+İÜAÄ¬ é1˜@¸Që…?Ê{·©=AÄ¬Òé1˜@Që…¸R?Ì!‚E»ÿAÄ­é1˜@=p£×
+=?Ê’ĞFÓîWAÄ­6é1˜@™™™™™š?Ëš’rŸAÄ­hé1˜@™™™™™š?ÊÙyBC¾VAÄ­šé1˜@™™™™™š?Ëš’rŸAÄ­Ìé1˜@(õÂ\)?ÊƒíêAÄ­şé1˜@
+=p£×
+?Ë.Ü˜ÚË“AÄ®0é1˜@¸Që…¸?Êğİ¼ŠRAÄ®bé1˜@ë…¸Qì?Ë­¦,Ã»AÄ®”é1˜@\(õÂ?ÊÑ¨Âa8AÄ®Æé1˜@£×
+=p¤?ÊáG®záAÄ®øé1˜@G®záH?Êš³ni?\AÄ¯*é1˜@(õÂ\)?ÊƒíêAÄ¯\é1˜@G®záH?Êš³ni?\AÄ¯é1˜@333333?ÊŠêÇ=eAÄ¯Àé1˜@záG®{?Éû-u ‘AÄ¯òé1˜@¸Që…¸?Ê+nõäÔAÄ°$é1˜@=p£×
+=?Ê’ĞFÓîWAÄ°Vé1˜@
+=p£×
+?Êk=.Åc@AÄ°ˆé1˜@G®záH?Ë\ÿ‘fÛAÄ°ºé1˜@(õÂ\)?Ì €ûC]AÄ°ìé1˜@¸Që…¸?Êğİ¼ŠRAÄ±é1˜@p£×
+=q?Ë{–…7AÄ±Pé1˜@G®záH?ÉÒ±şŸY$AÄ±‚é1˜@(õÂ\)?ËE÷ÖŸi	AÄ±´é1˜@®záG®?ÊéÖ.ÏAÄ±æé1˜@
+=p£×
+?Êk=.Åc@AÄ²é1˜@G®záH?Ë\ÿ‘fÛAÄ²Jé1˜@¸Që…¸?Êğİ¼ŠRAÄ²|é1˜@®záG®?Ê#j:L†‘AÄ²®é1˜@=p£×
+=?ÉÊ‘­; ’AÄ²àé1˜@®záG®?ÊéÖ.ÏAÄ³é1˜@®záG®?Ê#j:L†‘AÄ³Dé1˜@      ?Ë'$zÿAÄ³vé1˜@záG®?Ês,#q€`AÄ³¨é1˜@G®záH?Ë\ÿ‘fÛAÄ³Úé1˜@Â\(õÃ?Ê3q;¢ınAÄ´é1˜@\(õÂ\?ËlOO5±»AÄ´>é1˜@ÌÌÌÌÌÍ?Ë jËÒÀ–AÄ´pé1˜@záG®{?Éû-u ‘AÄ´¢é1˜@õÂ\(ö?Ê[XxöqAÄ´Ôé1˜@Që…¸R?ÉÚÏÂ)6AÄµé1˜@×
+=p£×?É‰2
+;•ÈAÄµ8é1˜@×
+=p£×?Ë-ø ¿šAÄµjé1˜@=p£×
+=?ÉÊ‘­; ’AÄµœé1˜@      ?ÈÉ~ô?rHAÄµÎé1˜@…¸Që…?Ê>—§İAÄ¶ é1˜@Â\(õÃ?Ê3q;¢ınAÄ¶2é1˜@ffffff?Èó¨½„–‘AÄ¶dé1˜@p£×
+=q?ÉóÑóNAÄ¶–é1˜@G®záH?Êš³ni?\AÄ¶Èé1˜@ë…¸Qì?ÊSaø…ZÉAÄ¶úé1˜@ÌÌÌÌÌÍ?Ê;q<5*AÄ·,é1˜@×
+=p£×?É‰2
+;•ÈAÄ·^é1˜@
+=p£×
+?Êk=.Åc@AÄ·é1˜@áG®zá?ÊKilv2AÄ·Âé1˜@Â\(õÃ?È°S9ìAÄ·ôé1˜@G®záH?Êš³ni?\AÄ¸&é1˜@£×
+=p¤?Ë¡£–à$ªAÄ¸Xé1˜@záG®?É©ö¬—z’AÄ¸Šé1˜@p£×
+=q?É` ¾. AÄ¸¼é1˜@333333?ÉG)Wòv[AÄ¸îé1˜@áG®zá?Ëîëpõ6AÄ¹ é1˜@…¸Që…?Ê>—§İAÄ¹Ré1˜@¸Që…¸?Ê+nõäÔAÄ¹„é1˜@…¸Që…?Ê>—§İAÄ¹¶é1˜@Që…¸R?Ê¢”@_ÃAÄ¹èé1˜@×
+=p£×?ÊCnu„“AÄºé1˜@=p£×
+=?ÉÊ‘­; ’AÄºLé1˜@™™™™™š?ÊÙyBC¾VAÄº~é1˜@p£×
+=q?ÉóÑóNAÄº°é1˜@…¸Që…?Ê>—§İAÄºâé1˜@áG®zá?ÊKilv2AÄ»é1˜@¸Që…?É²!Mµ|¯AÄ»Fé1˜@®záG®?Éx¿ê:úAÄ»xé1˜@      ?ÊcK×á¥AÄ»ªé1˜@=p£×
+=?ÈâÓÌM‚LAÄ»Üé1˜@®záG®?Éx¿ê:úAÄ¼é1˜@¸Që…?É>Ü¨á’AÄ¼@é1˜@¸Që…¸?Ê+nõäÔAÄ¼ré1˜@p£×
+=q?ÉóÑóNAÄ¼¤é1˜@áG®zá?É%ãùk!·AÄ¼Öé1˜@ë…¸Qì?É‘g"¹=eAÄ½é1˜@záG®?ÈÑópûKAÄ½:é1˜@(õÂ\)?ÉºIW7?ìAÄ½lé1˜@¸Që…?É²!Mµ|¯AÄ½é1˜@333333?ÇšãGé»AÄ½Ğé1˜@Që…¸R?ÉÚÏÂ)6AÄ¾é1˜@õÂ\(ö?É.9pqöAÄ¾4é1˜@=p£×
+=?ÈâÓÌM‚LAÄ¾fé1˜@
+¸Që…¸?Çd’İTØAÄ¾˜é1˜@\(õÂ?Ér[ª¨AÄ¾Êé1˜@Â\(õÃ?È°S9ìAÄ¾üé1˜@\(õÂ?Ér[ª¨AÄ¿.é1˜@p£×
+=q?ÉóÑóNAÄ¿`é1˜@áG®zá?É%ãùk!·AÄ¿’é1˜@™™™™™š?ÈŸ÷Z¹SAÄ¿Äé1˜@ÌÌÌÌÌÍ?ÈIJuğW¬AÄ¿öé1˜@¸Që…¸?É0½|SnAÄÀ(é1˜@záG®{?ÈüõŒ­AÄÀZé1˜@\(õÂ?Ér[ª¨AÄÀŒé1˜@G®záH?ÉÒ±şŸY$AÄÀ¾é1˜@záG®{?ÈüõŒ­AÄÀğé1˜@…¸Që…?È–†ùáF¸AÄÁ"é1˜@=p£×
+=?ÈâÓÌM‚LAÄÁTé1˜@záG®?Ês,#q€`AÄÁ†é1˜@záG®{?ÈüõŒ­AÄÁ¸é1˜@ÌÌÌÌÌÍ?É‹¾Ëñ3AÄÁêé1˜@®záG®?È§|Ÿ±AÄÂé1˜@Â\(õÃ?È°S9ìAÄÂNé1˜@™™™™™š?ÈŸ÷Z¹SAÄÂ€é1˜@¸Që…?É>Ü¨á’AÄÂ²é1˜@záG®?ÈÑópûKAÄÂäé1˜@\(õÂ\?È…rœ<jAÄÃé1˜@\(õÂ\?ÉW»¥ÿ$AAÄÃHé1˜@ë…¸Qì?ÈÁ”5c±AÄÃzé1˜@(õÂ\)?ÉºIW7?ìAÄÃ¬é1˜@p£×
+=q?Èşş½AÄÃŞé1˜@\(õÂ?ÊM:æˆAÄÄé1˜@\(õÂ\?ÉW»¥ÿ$AAÄÄBé1˜@
+áG®zá?Çvy>ÓZDAÄÄté1˜@×
+=p£×?È¸MåŠ¬AÄÄ¦é1˜@záG®?ÈÑópûKAÄÄØé1˜@ffffff?Èó¨½„–‘AÄÅ
+é1˜@
+ffffff?Ç@šQ£AÄÅ<é1˜@
+      ?ÇUĞMáAÄÅné1˜@333333?ÈtQNàÊ¶AÄÅ é1˜@ë…¸Qì?Çé‘M	)fAÄÅÒé1˜@
+=p£×
+?É¡ÉqbîÌAÄÆé1˜@záG®{?È&§dU(AÄÆ6é1˜@™™™™™š?Ép‚İ—	AÄÆhé1˜@G®záH?Ç¢ÿåÿu AÄÆšé1˜@G®záH?È|ã4}ÄAÄÆÌé1˜@
+=p£×
+?ÇˆRĞÿ3óAÄÆşé1˜@×
+=p£×?È¸MåŠ¬AÄÇ0é1˜@×
+=p£×?ÇàÊ‡çtZAÄÇbé1˜@£×
+=p¤?ÉÒòµ!AÄÇ”é1˜@333333?ÇšãGé»AÄÇÆé1˜@ë…¸Qì?É‘g"¹=eAÄÇøé1˜@…¸Që…?È–†ùáF¸AÄÈ*é1˜@333333?ÉG)Wòv[AÄÈ\é1˜@Â\(õÃ?È°S9ìAÄÈé1˜@¸Që…?É>Ü¨á’AÄÈÀé1˜@=p£×
+=?ÈŒZIüAÄÈòé1˜@
+\(õÂ?ÇR¿€3AÄÉ$é1˜@¸Që…¸?É0½|SnAÄÉVé1˜@£×
+=p¤?È7ÿQ¿AÄÉˆé1˜@
+=p£×
+=?Ç.‰†5¸€AÄÉºé1˜@Â\(õÃ?ÇØ ‡Çe-AÄÉìé1˜@ffffff?Èó¨½„–‘AÄÊé1˜@p£×
+=q?ÅèúeqÔıAÄÊPé1˜@ÌÌÌÌÌÍ?ÈIJuğW¬AÄÊ‚é1˜@=p£×
+=?ÈâÓÌM‚LAÄÊ´é1˜@p£×
+=q?Ç´·ñg+DAÄÊæé1˜@
+áG®zá?Çvy>ÓZDAÄËé1˜@\(õÂ\?Ç«İ” XAÄËJé1˜@…¸Që…?Ç½‰ŸAÄË|é1˜@£×
+=p¤?È7ÿQ¿AÄË®é1˜@¸Që…¸?È@¦TÄt AÄËàé1˜@áG®zá?É%ãùk!·AÄÌé1˜@£×
+=p¤?ÉÒòµ!AÄÌDé1˜@
+=p£×
+=?Ç.‰†5¸€AÄÌvé1˜@™™™™™š?ÈŸ÷Z¹SAÄÌ¨é1˜@
+£×
+=p¤?Ç[™Pò#AÄÌÚé1˜@®záG®?ÇÏ3I%´AÄÍé1˜@ë…¸Qì?ÈÁ”5c±AÄÍ>é1˜@
+=p£×
+?Èc$z‹$¿AÄÍpé1˜@Â\(õÃ?ÇØ ‡Çe-AÄÍ¢é1˜@ÌÌÌÌÌÍ?Æ‰fÙ	•FAÄÍÔé1˜@(õÂ\)?ÈÒ]Ü—àAÄÎé1˜@
+      ?ÇUĞMáAÄÎ8é1˜@®záG®?ÇÏ3I%´AÄÎjé1˜@G®záH?Ç¢ÿåÿu AÄÎœé1˜@
+Që…¸R?Ç7“­À˜hAÄÎÎé1˜@…¸Që…?È–†ùáF¸AÄÏ é1˜@\(õÂ?Ér[ª¨AÄÏ2é1˜@Â\(õÃ?Ê3q;¢ınAÄÏdé1˜@ffffff?ÈöÚAÄÏ–é1˜@333333?ÈtQNàÊ¶AÄÏÈé1˜@(õÂ\)?ÈÒ]Ü—àAÄÏúé1˜@ë…¸Qì?É‘g"¹=eAÄĞ,é1˜@™™™™™š?ÇÆbÈ6@}AÄĞ^é1˜@\(õÂ?È/TÏIåAÄĞé1˜@¸Që…¸?È@¦TÄt AÄĞÂé1˜@õÂ\(ö?Æ›û˜Ş¥$AÄĞôé1˜@®záG®?È§|Ÿ±AÄÑ&é1˜@
+õÂ\(ö?Çg¹Ñ[ÖAÄÑXé1˜@
+záG®{?ÇIuóYAÄÑŠé1˜@
+(õÂ\)?Ç%{ÖäkİAÄÑ¼é1˜@£×
+=p¤?ÉÒòµ!AÄÑîé1˜@
+=p£×
+?Èc$z‹$¿AÄÒ é1˜@p£×
+=q?Èşş½AÄÒRé1˜@      ?ÈÉ~ô?rHAÄÒ„é1˜@£×
+=p¤?È7ÿQ¿AÄÒ¶é1˜@333333?ÇšãGé»AÄÒèé1˜@	\(õÂ\?ÆÊ-1GÿÉAÄÓé1˜@áG®zá?ÈQë…¸RAÄÓLé1˜@Që…¸R?ÈC-9póAÄÓ~é1˜@
+      ?ÇUĞMáAÄÓ°é1˜@      ?ÇòTÚ¹Ì;AÄÓâé1˜@333333?ÈtQNàÊ¶AÄÔé1˜@333333?ÇšãGé»AÄÔFé1˜@£×
+=p¤?È7ÿQ¿AÄÔxé1˜@=p£×
+=?ÈŒZIüAÄÔªé1˜@
+ÌÌÌÌÌÍ?Çm‡\$¨)AÄÔÜé1˜@£×
+=p¤?È7ÿQ¿AÄÕé1˜@
+ÌÌÌÌÌÍ?Çm‡\$¨)AÄÕ@é1˜@
+      ?ÇUĞMáAÄÕré1˜@\(õÂ?È/TÏIåAÄÕ¤é1˜@™™™™™š?ÇÆbÈ6@}AÄÕÖé1˜@Â\(õÃ?ÇØ ‡Çe-AÄÖé1˜@…¸Që…?Ç½‰ŸAÄÖ:é1˜@
+õÂ\(ö?Çg¹Ñ[ÖAÄÖlé1˜@áG®zá?É%ãùk!·AÄÖé1˜@\(õÂ?ÆmjÜqüAÄÖĞé1˜@záG®?Çû4€'<AÄ×é1˜@×
+=p£×?È¸MåŠ¬AÄ×4é1˜@
+áG®zá?Çvy>ÓZDAÄ×fé1˜@      ?ÇòTÚ¹Ì;AÄ×˜é1˜@\(õÂ?È/TÏIåAÄ×Êé1˜@
+ÌÌÌÌÌÍ?Çm‡\$¨)AÄ×üé1˜@
+záG®?Çj›¦‘|AÄØ.é1˜@¸Që…¸?È@¦TÄt AÄØ`é1˜@	Â\(õÃ?ÆøãWâAÄØ’é1˜@Â\(õÃ?È°S9ìAÄØÄé1˜@	™™™™™š?Æå·ÑfWáAÄØöé1˜@\(õÂ\?Ç«İ” XAÄÙ(é1˜@
+=p£×
+=?Ç.‰†5¸€AÄÙZé1˜@
+\(õÂ?ÇR¿€3AÄÙŒé1˜@333333?ÇšãGé»AÄÙ¾é1˜@
+záG®?Çj›¦‘|AÄÙğé1˜@áG®zá?Æ’³"e†AÄÚ"é1˜@£×
+=p¤?È7ÿQ¿AÄÚTé1˜@
+áG®zá?Çvy>ÓZDAÄÚ†é1˜@p£×
+=q?Èşş½AÄÚ¸é1˜@
+áG®zá?Çvy>ÓZDAÄÚêé1˜@
+=p£×
+?Èc$z‹$¿AÄÛé1˜@
+      ?ÇUĞMáAÄÛNé1˜@Â\(õÃ?Æ"†sWñAÄÛ€é1˜@
+£×
+=p¤?Ç[™Pò#AÄÛ²é1˜@	Â\(õÃ?ÆøãWâAÄÛäé1˜@	Â\(õÃ?ÆøãWâAÄÜé1˜@
+záG®?Çj›¦‘|AÄÜHé1˜@	Â\(õÃ?ÆøãWâAÄÜzé1˜@…¸Që…?Ç½‰ŸAÄÜ¬é1˜@p£×
+=q?Èşş½AÄÜŞé1˜@	…¸Që…?ÆÜKÍHAÄİé1˜@
+=p£×
+?Èc$z‹$¿AÄİBé1˜@Â\(õÃ?Æ"†sWñAÄİté1˜@=p£×
+=?ÈâÓÌM‚LAÄİ¦é1˜@	¸Që…?Æ®ñd¤AÄİØé1˜@™™™™™š?ÇÆbÈ6@}AÄŞ
+é1˜@
+záG®{?ÇIuóYAÄŞ<é1˜@	Â\(õÃ?ÆøãWâAÄŞné1˜@p£×
+=q?Èşş½AÄŞ é1˜@	¸Që…?Æ®ñd¤AÄŞÒé1˜@	…¸Që…?ÆÜKÍHAÄßé1˜@®záG®?ÇÏ3I%´AÄß6é1˜@\(õÂ?È/TÏIåAÄßhé1˜@Â\(õÃ?È°S9ìAÄßšé1˜@áG®zá?ÈQë…¸RAÄßÌé1˜@Që…¸R?ÈC-9póAÄßşé1˜@ë…¸Qì?Çé‘M	)fAÄà0é1˜@
+záG®?Çj›¦‘|AÄàbé1˜@(õÂ\)?ÈÒ]Ü—àAÄà”é1˜@…¸Që…?Ç½‰ŸAÄàÆé1˜@
+ÌÌÌÌÌÍ?Çm‡\$¨)AÄàøé1˜@
+=p£×
+=?Ç.‰†5¸€AÄá*é1˜@
+      ?ÇUĞMáAÄá\é1˜@p£×
+=q?Ç´·ñg+DAÄáé1˜@p£×
+=q?Ç´·ñg+DAÄáÀé1˜@\(õÂ\?Ç«İ” XAÄáòé1˜@™™™™™š?ÇÆbÈ6@}AÄâ$é1˜@G®záH?Ç¢ÿåÿu AÄâVé1˜@¸Që…?Ç‘:ˆ6¼AÄâˆé1˜@
+záG®?Çj›¦‘|AÄâºé1˜@      ?Æ+•†­
+#AÄâìé1˜@
+£×
+=p¤?Ç[™Pò#AÄãé1˜@ÌÌÌÌÌÍ?Æ‰fÙ	•FAÄãPé1˜@ffffff?ÈöÚAÄã‚é1˜@Â\(õÃ?È°S9ìAÄã´é1˜@
+=p£×
+?ÇˆRĞÿ3óAÄãæé1˜@	333333?Æ·¾9Õ‡6AÄäé1˜@£×
+=p¤?È7ÿQ¿AÄäJé1˜@¸Që…¸?É0½|SnAÄä|é1˜@¸Që…?Ç‘:ˆ6¼AÄä®é1˜@£×
+=p¤?ÉÒòµ!AÄäàé1˜@
+\(õÂ?ÇR¿€3AÄåé1˜@ë…¸Qì?ÈÁ”5c±AÄåDé1˜@£×
+=p¤?È7ÿQ¿AÄåvé1˜@¸Që…¸?È@¦TÄt AÄå¨é1˜@
+\(õÂ?ÇR¿€3AÄåÚé1˜@ë…¸Qì?Çé‘M	)fAÄæé1˜@333333?ÈtQNàÊ¶AÄæ>é1˜@ÌÌÌÌÌÍ?ÈIJuğW¬AÄæpé1˜@™™™™™š?Ép‚İ—	AÄæ¢é1˜@®záG®?È§|Ÿ±AÄæÔé1˜@ÌÌÌÌÌÍ?ÈIJuğW¬AÄçé1˜@ë…¸Qì?ÈÁ”5c±AÄç8é1˜@Që…¸R?Èë?°¹ıŒAÄçjé1˜@záG®{?È&§dU(AÄçœé1˜@      ?ÈÉ~ô?rHAÄçÎé1˜@×
+=p£×?ÇàÊ‡çtZAÄè é1˜@áG®zá?ÈQë…¸RAÄè2é1˜@ÌÌÌÌÌÍ?É‹¾Ëñ3AÄèdé1˜@
+=p£×
+?Èc$z‹$¿AÄè–é1˜@¸Që…¸?É0½|SnAÄèÈé1˜@®záG®?Ê#j:L†‘AÄèúé1˜@      ?ÇòTÚ¹Ì;AÄé,é1˜@(õÂ\)?ÈÚe[xAÄé^é1˜@¸Që…¸?É0½|SnAÄéé1˜@ÌÌÌÌÌÍ?ÈIJuğW¬AÄéÂé1˜@\(õÂ?È/TÏIåAÄéôé1˜@
+=p£×
+?Èc$z‹$¿AÄê&é1˜@™™™™™š?ÈŸ÷Z¹SAÄêXé1˜@¸Që…¸?È@¦TÄt AÄêŠé1˜@záG®{?È&§dU(AÄê¼é1˜@ÌÌÌÌÌÍ?ÈIJuğW¬AÄêîé1˜@áG®zá?ÈQë…¸RAÄë é1˜@£×
+=p¤?ÉÒòµ!AÄëRé1˜@õÂ\(ö?ÈZ‰…“-AÄë„é1˜@záG®?ÈÑópûKAÄë¶é1˜@p£×
+=q?É` ¾. AÄëèé1˜@™™™™™š?Ép‚İ—	AÄìé1˜@£×
+=p¤?È7ÿQ¿AÄìLé1˜@õÂ\(ö?É.9pqöAÄì~é1˜@¸Që…¸?É0½|SnAÄì°é1˜@=p£×
+=?ÈâÓÌM‚LAÄìâé1˜@ë…¸Qì?ÈÁ”5c±AÄíé1˜@¸Që…¸?É0½|SnAÄíFé1˜@p£×
+=q?Èşş½AÄíxé1˜@®záG®?Éx¿ê:úAÄíªé1˜@      ?ÈÉ~ô?rHAÄíÜé1˜@£×
+=p¤?È7ÿQ¿AÄîé1˜@záG®{?È&§dU(AÄî@é1˜@záG®{?È&§dU(AÄîré1˜@      ?ÈÉ~ô?rHAÄî¤é1˜@õÂ\(ö?ÈZ‰…“-AÄîÖé1˜@ë…¸Qì?ÈÁ”5c±AÄïé1˜@™™™™™š?ÇÆbÈ6@}AÄï:é1˜@…¸Që…?È–†ùáF¸AÄïlé1˜@      ?ÈÉ~ô?rHAÄïé1˜@\(õÂ\?ÉW»¥ÿ$AAÄïĞé1˜@õÂ\(ö?É.9pqöAÄğé1˜@áG®zá?É%ãùk!·AÄğ4é1˜@
+=p£×
+?É¡ÉqbîÌAÄğfé1˜@      ?ÇòTÚ¹Ì;AÄğ˜é1˜@      ?ÈÉ~ô?rHAÄğÊé1˜@ÌÌÌÌÌÍ?ÈIJuğW¬AÄğüé1˜@(õÂ\)?ÈÚe[xAÄñ.é1˜@®záG®?Éx¿ê:úAÄñ`é1˜@G®záH?È|ã4}ÄAÄñ’é1˜@×
+=p£×?É‰2
+;•ÈAÄñÄé1˜@(õÂ\)?ÉºIW7?ìAÄñöé1˜@Që…¸R?Èë?°¹ıŒAÄò(é1˜@\(õÂ?È/TÏIåAÄòZé1˜@áG®zá?É%ãùk!·AÄòŒé1˜@®záG®?È§|Ÿ±AÄò¾é1˜@®záG®?È§|Ÿ±AÄòğé1˜@záG®?ÈÑópûKAÄó"é1˜@£×
+=p¤?ÉÒòµ!AÄóTé1˜@×
+=p£×?ÊCnu„“AÄó†é1˜@¸Që…?Ê{·©=AÄó¸é1˜@p£×
+=q?É` ¾. AÄóêé1˜@ë…¸Qì?Çé‘M	)fAÄôé1˜@G®záH?ÉOsÚ+*jAÄôNé1˜@záG®?É©ö¬—z’AÄô€é1˜@ffffff?Èó¨½„–‘AÄô²é1˜@×
+=p£×?ÊCnu„“AÄôäé1˜@¸Që…?É²!Mµ|¯AÄõé1˜@™™™™™š?ÊÙyBC¾VAÄõHé1˜@záG®{?ÈüõŒ­AÄõzé1˜@®záG®?Éx¿ê:úAÄõ¬é1˜@×
+=p£×?É‰2
+;•ÈAÄõŞé1˜@õÂ\(ö?ÈZ‰…“-AÄöé1˜@
+=p£×
+?É¡ÉqbîÌAÄöBé1˜@p£×
+=q?ÉóÑóNAÄöté1˜@áG®zá?ÊKilv2AÄö¦é1˜@×
+=p£×?ÊCnu„“AÄöØé1˜@záG®?ÈÑópûKAÄ÷
+é1˜@õÂ\(ö?Ê[XxöqAÄ÷<é1˜@p£×
+=q?Ç´·ñg+DAÄ÷né1˜@záG®?Ês,#q€`AÄ÷ é1˜@…¸Që…?ÊÉÕ—“HóAÄ÷Òé1˜@      ?ÈÉ~ô?rHAÄøé1˜@…¸Që…?Ê>—§İAÄø6é1˜@™™™™™š?ÊY_6AÄøhé1˜@G®záH?Êš³ni?\AÄøšé1˜@(õÂ\)?ÈÚe[xAÄøÌé1˜@ë…¸Qì?ÊSaø…ZÉAÄøşé1˜@…¸Që…?ÉhC%¿îAÄù0é1˜@ë…¸Qì?É‘g"¹=eAÄùbé1˜@áG®zá?ÊKilv2AÄù”é1˜@õÂ\(ö?Ê[XxöqAÄùÆé1˜@Â\(õÃ?Ê3q;¢ınAÄùøé1˜@Â\(õÃ?É€úM–NwAÄú*é1˜@áG®zá?Ëîëpõ6AÄú\é1˜@…¸Që…?Ê>—§İAÄúé1˜@Â\(õÃ?Êø¥cÕšAÄúÀé1˜@áG®zá?ÊKilv2AÄúòé1˜@      ?ÊcK×á¥AÄû$é1˜@ffffff?Ê²NéäÒÅAÄûVé1˜@ë…¸Qì?É‘g"¹=eAÄûˆé1˜@ffffff?Éë©GOAÄûºé1˜@\(õÂ?ÊM:æˆAÄûìé1˜@      ?É™™™™™šAÄüé1˜@¸Që…?Ë>FDĞSHAÄüPé1˜@¸Që…¸?Ê+nõäÔAÄü‚é1˜@Që…¸R?ÉÚÏÂ)6AÄü´é1˜@£×
+=p¤?Êc	
+1AÄüæé1˜@ffffff?Éë©GOAÄıé1˜@¸Që…¸?Ê+nõäÔAÄıJé1˜@¸Që…?Ê{·©=AÄı|é1˜@(õÂ\)?ÊƒíêAÄı®é1˜@333333?ÊŠêÇ=eAÄıàé1˜@¸Që…¸?Ê+nõäÔAÄşé1˜@=p£×
+=?ËUT{Ó¦AÄşDé1˜@áG®zá?Ëîëpõ6AÄşvé1˜@ë…¸Qì?Ë­¦,Ã»AÄş¨é1˜@Që…¸R?Ê¢”@_ÃAÄşÚé1˜@G®záH?Êš³ni?\AÄÿé1˜@£×
+=p¤?Êc	
+1AÄÿ>é1˜@×
+=p£×?ÊCnu„“AÄÿpé1˜@™™™™™š?ÊÙyBC¾VAÄÿ¢é1˜@      ?Ë'$zÿAÄÿÔé1˜@ë…¸Qì?ÊSaø…ZÉAÄ é1˜@®záG®?ÊéÖ.ÏAÄ 8é1˜@      ?ÊcK×á¥AÄ jé1˜@ffffff?Ê²NéäÒÅAÄ œé1˜@õÂ\(ö?Ê[XxöqAÄ Îé1˜@      ?Ëåº:[AÄ é1˜@záG®?Ë6’†,¡AÄ2é1˜@áG®zá?Ëîëpõ6AÄdé1˜@\(õÂ?Ë’qvš°“AÄ–é1˜@
+=p£×
+?Ë.Ü˜ÚË“AÄÈé1˜@G®záH?Ë\ÿ‘fÛAÄúé1˜@õÂ\(ö?Ëj*ºÒ¿AÄ,é1˜@¸Që…?Ê{·©=AÄ^é1˜@ë…¸Qì?Ë­¦,Ã»AÄé1˜@      ?Ë'$zÿAÄÂé1˜@záG®?Ês,#q€`AÄôé1˜@áG®zá?Ëîëpõ6AÄ&é1˜@¸Që…¸?Êğİ¼ŠRAÄXé1˜@G®záH?ÉÒ±şŸY$AÄŠé1˜@…¸Që…?ÊÉÕ—“HóAÄ¼é1˜@¸Që…?Ê{·©=AÄîé1˜@      ?Ëåº:[AÄ é1˜@(õÂ\)?ÉºIW7?ìAÄRé1˜@×
+=p£×?Ë-ø ¿šAÄ„é1˜@      ?Ë'$zÿAÄ¶é1˜@¸Që…?Ë>FDĞSHAÄèé1˜@ë…¸Qì?ÊSaø…ZÉAÄé1˜@záG®{?ÊÂ T¶r£AÄLé1˜@õÂ\(ö?Ëj*ºÒ¿AÄ~é1˜@™™™™™š?ÊÙyBC¾VAÄ°é1˜@…¸Që…?ËŠÕA…AÄâé1˜@\(õÂ\?ËlOO5±»AÄé1˜@      ?Ëåº:[AÄFé1˜@      ?É™™™™™šAÄxé1˜@ffffff?Ê²NéäÒÅAÄªé1˜@¸Që…¸?Ê+nõäÔAÄÜé1˜@
+=p£×
+?Ë.Ü˜ÚË“AÄé1˜@õÂ\(ö?Ê[XxöqAÄ@é1˜@G®záH?Êš³ni?\AÄré1˜@záG®{?ÊÂ T¶r£AÄ¤é1˜@\(õÂ?ÊÑ¨Âa8AÄÖé1˜@záG®?Ês,#q€`AÄé1˜@¸Që…¸?Ë°Í`]uAÄ:é1˜@
+=p£×
+?Ëí"1½cAÄlé1˜@…¸Që…?Ê>—§İAÄé1˜@®záG®?ÌdKCæ¶¶AÄĞé1˜@…¸Që…?ËŠÕA…AÄ	é1˜@ë…¸Qì?É‘g"¹=eAÄ	4é1˜@333333?ÊŠêÇ=eAÄ	fé1˜@(õÂ\)?Ì €ûC]AÄ	˜é1˜@G®záH?Ë\ÿ‘fÛAÄ	Êé1˜@\(õÂ\?Éâêú?çXAÄ	üé1˜@£×
+=p¤?Êc	
+1AÄ
+.é1˜@Që…¸R?ÉÚÏÂ)6AÄ
+`é1˜@¸Që…?Ê{·©=AÄ
+’é1˜@
+=p£×
+?Êk=.Åc@AÄ
+Äé1˜@\(õÂ\?Éâêú?çXAÄ
+öé1˜@G®záH?Ë\ÿ‘fÛAÄ(é1˜@=p£×
+=?ËUT{Ó¦AÄZé1˜@p£×
+=q?Êº(Æ(íAÄŒé1˜@G®záH?ÌÒBbGYøAÄ¾é1˜@=p£×
+=?ËUT{Ó¦AÄğé1˜@ë…¸Qì?Ë­¦,Ã»AÄ"é1˜@ÌÌÌÌÌÍ?Ë jËÒÀ–AÄTé1˜@õÂ\(ö?Ëj*ºÒ¿AÄ†é1˜@õÂ\(ö?Ê[XxöqAÄ¸é1˜@G®záH?Êš³ni?\AÄêé1˜@ÌÌÌÌÌÍ?Ë jËÒÀ–AÄé1˜@p£×
+=q?Êº(Æ(íAÄNé1˜@ffffff?Ì0gG/¦½AÄ€é1˜@®záG®?Ë©9…œ8QAÄ²é1˜@\(õÂ\?Êªr½áCÒAÄäé1˜@=p£×
+=?ËUT{Ó¦AÄé1˜@      ?Ë'$zÿAÄHé1˜@…¸Që…?Ê>—§İAÄzé1˜@ffffff?ËsóúKûöAÄ¬é1˜@\(õÂ\?ËlOO5±»AÄŞé1˜@ÌÌÌÌÌÍ?Ê;q<5*AÄé1˜@G®záH?Ë\ÿ‘fÛAÄBé1˜@záG®{?Éû-u ‘AÄté1˜@G®záH?Ë\ÿ‘fÛAÄ¦é1˜@p£×
+=q?Ë{–…7AÄØé1˜@
+=p£×
+?Ëí"1½cAÄ
+é1˜@®záG®?Éx¿ê:úAÄ<é1˜@\(õÂ\?Êªr½áCÒAÄné1˜@G®záH?Êš³ni?\AÄ é1˜@(õÂ\)?Ì €ûC]AÄÒé1˜@®záG®?Ë©9…œ8QAÄé1˜@Â\(õÃ?Ë¸_(Ø|AÄ6é1˜@Â\(õÃ?Ë¸_(Ø|AÄhé1˜@záG®?Ë6’†,¡AÄšé1˜@p£×
+=q?ÉóÑóNAÄÌé1˜@®záG®?Ë©9…œ8QAÄşé1˜@™™™™™š?Ëš’rŸAÄ0é1˜@\(õÂ?Ë’qvš°“AÄbé1˜@záG®?Ëô£¤ICÁAÄ”é1˜@¸Që…¸?Êğİ¼ŠRAÄÆé1˜@333333?ÌÃ±0âŠhAÄøé1˜@Â\(õÃ?Êø¥cÕšAÄ*é1˜@\(õÂ?ÌNÆ¿U¼AÄ\é1˜@\(õÂ?Ë’qvš°“AÄé1˜@záG®{?ÊÂ T¶r£AÄÀé1˜@(õÂ\)?ËE÷ÖŸi	AÄòé1˜@p£×
+=q?Ì7ÖÕ+İÜAÄ$é1˜@¸Që…¸?Ë°Í`]uAÄVé1˜@G®záH?Ë\ÿ‘fÛAÄˆé1˜@\(õÂ\?ÉW»¥ÿ$AAÄºé1˜@G®záH?ÌÏ$ŸAÄìé1˜@=p£×
+=?ÉÊ‘­; ’AÄé1˜@£×
+=p¤?Ë¡£–à$ªAÄPé1˜@õÂ\(ö?ËŞ<K‰AÄ‚é1˜@záG®?Ë6’†,¡AÄ´é1˜@áG®zá?Ëîëpõ6AÄæé1˜@×
+=p£×?Ë-ø ¿šAÄé1˜@\(õÂ?ÊÑ¨Âa8AÄJé1˜@
+=p£×
+?Ëí"1½cAÄ|é1˜@(õÂ\)?ËE÷ÖŸi	AÄ®é1˜@ÌÌÌÌÌÍ?Ë¿îà¾%AÄàé1˜@      ?Ëåº:[AÄé1˜@õÂ\(ö?ËŞ<K‰AÄDé1˜@=p£×
+=?Ì•]5¸éAÄvé1˜@(õÂ\)?Ì €ûC]AÄ¨é1˜@£×
+=p¤?Ë¡£–à$ªAÄÚé1˜@õÂ\(ö?Ëj*ºÒ¿AÄé1˜@®záG®?ÌdKCæ¶¶AÄ>é1˜@…¸Që…?ËŠÕA…AÄpé1˜@×
+=p£×?Ë-ø ¿šAÄ¢é1˜@=p£×
+=?ËUT{Ó¦AÄÔé1˜@™™™™™š?ÊÙyBC¾VAÄé1˜@õÂ\(ö?Ëj*ºÒ¿AÄ8é1˜@®záG®?ÊéÖ.ÏAÄjé1˜@ffffff?Ê²NéäÒÅAÄœé1˜@\(õÂ\?ËlOO5±»AÄÎé1˜@\(õÂ\?ËlOO5±»AÄ é1˜@záG®?Ë6’†,¡AÄ2é1˜@¸Që…¸?Ìk­>_ÏvAÄdé1˜@záG®{?ÊÂ T¶r£AÄ–é1˜@×
+=p£×?ËÇ|‰¿*ØAÄÈé1˜@p£×
+=q?Êº(Æ(íAÄúé1˜@®záG®?Ë©9…œ8QAÄ,é1˜@¸Që…?Ê{·©=AÄ^é1˜@
+=p£×
+?Ë.Ü˜ÚË“AÄé1˜@£×
+=p¤?Ë¡£–à$ªAÄÂé1˜@£×
+=p¤?ÊáG®záAÄôé1˜@p£×
+=q?Ë{–…7AÄ&é1˜@×
+=p£×?ËÇ|‰¿*ØAÄXé1˜@Që…¸R?Ì!‚E»ÿAÄŠé1˜@ÌÌÌÌÌÍ?Ë jËÒÀ–AÄ¼é1˜@Që…¸R?Ì!‚E»ÿAÄîé1˜@G®záH?Ë\ÿ‘fÛAÄ é1˜@Â\(õÃ?Êø¥cÕšAÄRé1˜@záG®{?ÊÂ T¶r£AÄ„é1˜@333333?ËM§=pˆˆAÄ¶é1˜@™™™™™š?ÊÙyBC¾VAÄèé1˜@ffffff?ËsóúKûöAÄé1˜@G®záH?Ë\ÿ‘fÛAÄLé1˜@áG®zá?Ëîëpõ6AÄ~é1˜@      ?Ëåº:[AÄ°é1˜@=p£×
+=?Ì•]5¸éAÄâé1˜@™™™™™š?ÊÙyBC¾VAÄé1˜@\(õÂ?Ë’qvš°“AÄFé1˜@záG®?Ëô£¤ICÁAÄxé1˜@záG®?Ë6’†,¡AÄªé1˜@=p£×
+=?ËUT{Ó¦AÄÜé1˜@Që…¸R?ÉÚÏÂ)6AÄ é1˜@¸Që…?Ë>FDĞSHAÄ @é1˜@™™™™™š?ÊÙyBC¾VAÄ ré1˜@£×
+=p¤?ÊáG®záAÄ ¤é1˜@záG®?Ëô£¤ICÁAÄ Öé1˜@záG®?Ês,#q€`AÄ!é1˜@áG®zá?Ì‰"ÁjAÄ!:é1˜@…¸Që…?ÊÉÕ—“HóAÄ!lé1˜@…¸Që…?ËŠÕA…AÄ!é1˜@ffffff?Ì0gG/¦½AÄ!Ğé1˜@
+=p£×
+?Ë.Ü˜ÚË“AÄ"é1˜@õÂ\(ö?Ê[XxöqAÄ"4é1˜@¸Që…¸?Êğİ¼ŠRAÄ"fé1˜@      ?ÊcK×á¥AÄ"˜é1˜@…¸Që…?ÌF°iÏ¸AÄ"Êé1˜@\(õÂ\?Êªr½áCÒAÄ"üé1˜@333333?ËM§=pˆˆAÄ#.é1˜@G®záH?Ë\ÿ‘fÛAÄ#`é1˜@¸Që…¸?Ê+nõäÔAÄ#’é1˜@Që…¸R?Ëd¨‚,¦AÄ#Äé1˜@®záG®?ÊéÖ.ÏAÄ#öé1˜@      ?Ëåº:[AÄ$(é1˜@áG®zá?Ëîëpõ6AÄ$Zé1˜@®záG®?Ë©9…œ8QAÄ$Œé1˜@…¸Që…?ÊÉÕ—“HóAÄ$¾é1˜@…¸Që…?ËŠÕA…AÄ$ğé1˜@p£×
+=q?Ë{–…7AÄ%"é1˜@ffffff?Ê²NéäÒÅAÄ%Té1˜@záG®{?Éû-u ‘AÄ%†é1˜@£×
+=p¤?ÊáG®záAÄ%¸é1˜@\(õÂ\?ËlOO5±»AÄ%êé1˜@333333?ËM§=pˆˆAÄ&é1˜@×
+=p£×?Ë-ø ¿šAÄ&Né1˜@333333?ÊŠêÇ=eAÄ&€é1˜@\(õÂ\?Êªr½áCÒAÄ&²é1˜@ffffff?Ê²NéäÒÅAÄ&äé1˜@G®záH?ÌÏ$ŸAÄ'é1˜@™™™™™š?ÊÙyBC¾VAÄ'Hé1˜@p£×
+=q?ÉóÑóNAÄ'zé1˜@áG®zá?Ëîëpõ6AÄ'¬é1˜@záG®?Ëô£¤ICÁAÄ'Şé1˜@£×
+=p¤?ÊáG®záAÄ(é1˜@ë…¸Qì?ÊSaø…ZÉAÄ(Bé1˜@(õÂ\)?ËE÷ÖŸi	AÄ(té1˜@=p£×
+=?Ê’ĞFÓîWAÄ(¦é1˜@333333?ËM§=pˆˆAÄ(Øé1˜@\(õÂ\?Éâêú?çXAÄ)
+é1˜@ÌÌÌÌÌÍ?Ë jËÒÀ–AÄ)<é1˜@záG®?Ëô£¤ICÁAÄ)né1˜@ë…¸Qì?ÊSaø…ZÉAÄ) é1˜@Â\(õÃ?ÌsNd+¨AÄ)Òé1˜@G®záH?Êš³ni?\AÄ*é1˜@ÌÌÌÌÌÍ?Ë jËÒÀ–AÄ*6é1˜@\(õÂ\?Éâêú?çXAÄ*hé1˜@\(õÂ\?Êªr½áCÒAÄ*šé1˜@ÌÌÌÌÌÍ?Ë jËÒÀ–AÄ*Ìé1˜@Â\(õÃ?Ê3q;¢ınAÄ*şé1˜@G®záH?Êš³ni?\AÄ+0é1˜@ÌÌÌÌÌÍ?Ê;q<5*AÄ+bé1˜@p£×
+=q?ÉóÑóNAÄ+”é1˜@záG®?Ë6’†,¡AÄ+Æé1˜@ë…¸Qì?ÊSaø…ZÉAÄ+øé1˜@®záG®?Ë©9…œ8QAÄ,*é1˜@Që…¸R?Ì!‚E»ÿAÄ,\é1˜@£×
+=p¤?ÊáG®záAÄ,é1˜@…¸Që…?ÊÉÕ—“HóAÄ,Àé1˜@×
+=p£×?Ë-ø ¿šAÄ,òé1˜@p£×
+=q?Êº(Æ(íAÄ-$é1˜@Â\(õÃ?Ê3q;¢ınAÄ-Vé1˜@záG®{?Ëƒ6ñ»Õ/AÄ-ˆé1˜@=p£×
+=?ËUT{Ó¦AÄ-ºé1˜@¸Që…¸?Êğİ¼ŠRAÄ-ìé1˜@333333?ËM§=pˆˆAÄ.é1˜@×
+=p£×?Ë-ø ¿šAÄ.Pé1˜@333333?ËM§=pˆˆAÄ.‚é1˜@=p£×
+=?ÉÊ‘­; ’AÄ.´é1˜@¸Që…¸?Ê+nõäÔAÄ.æé1˜@      ?ÊcK×á¥AÄ/é1˜@333333?ÊŠêÇ=eAÄ/Jé1˜@áG®zá?Ëîëpõ6AÄ/|é1˜@¸Që…¸?Ë°Í`]uAÄ/®é1˜@\(õÂ?ÊÑ¨Âa8AÄ/àé1˜@ÌÌÌÌÌÍ?Ê;q<5*AÄ0é1˜@      ?Ë'$zÿAÄ0Dé1˜@záG®?Ês,#q€`AÄ0vé1˜@G®záH?ÉÒ±şŸY$AÄ0¨é1˜@…¸Që…?ÊÉÕ—“HóAÄ0Úé1˜@(õÂ\)?ËE÷ÖŸi	AÄ1é1˜@záG®{?Ëƒ6ñ»Õ/AÄ1>é1˜@Â\(õÃ?Ë¸_(Ø|AÄ1pé1˜@záG®{?ÊÂ T¶r£AÄ1¢é1˜@£×
+=p¤?Êc	
+1AÄ1Ôé1˜@G®záH?Êš³ni?\AÄ2é1˜@G®záH?ÉÒ±şŸY$AÄ28é1˜@      ?Ë'$zÿAÄ2jé1˜@záG®{?ÊÂ T¶r£AÄ2œé1˜@Â\(õÃ?Êø¥cÕšAÄ2Îé1˜@¸Që…?Ê{·©=AÄ3 é1˜@ffffff?Ê²NéäÒÅAÄ32é1˜@p£×
+=q?Ë{–…7AÄ3dé1˜@\(õÂ?Ë’qvš°“AÄ3–é1˜@=p£×
+=?Ê’ĞFÓîWAÄ3Èé1˜@ë…¸Qì?Ë­¦,Ã»AÄ3úé1˜@ë…¸Qì?ËÖ‘µÅLñAÄ4,é1˜@×
+=p£×?ÊCnu„“AÄ4^é1˜@333333?ÉÂnË“"İAÄ4é1˜@õÂ\(ö?Ê[XxöqAÄ4Âé1˜@      ?Ë'$zÿAÄ4ôé1˜@
+=p£×
+?Ëí"1½cAÄ5&é1˜@
+=p£×
+?Ë.Ü˜ÚË“AÄ5Xé1˜@×
+=p£×?Ë-ø ¿šAÄ5Šé1˜@ffffff?Éë©GOAÄ5¼é1˜@õÂ\(ö?ËŞ<K‰AÄ5îé1˜@™™™™™š?ÊY_6AÄ6 é1˜@õÂ\(ö?Ëj*ºÒ¿AÄ6Ré1˜@õÂ\(ö?Ëj*ºÒ¿AÄ6„é1˜@ffffff?Ê²NéäÒÅAÄ6¶é1˜@=p£×
+=?Ê’ĞFÓîWAÄ6èé1˜@…¸Që…?ÊÉÕ—“HóAÄ7é1˜@£×
+=p¤?ÊáG®záAÄ7Lé1˜@ë…¸Qì?Ë­¦,Ã»AÄ7~é1˜@¸Që…¸?Êğİ¼ŠRAÄ7°é1˜@Â\(õÃ?Êø¥cÕšAÄ7âé1˜@¸Që…¸?Ê+nõäÔAÄ8é1˜@záG®{?ÊÂ T¶r£AÄ8Fé1˜@333333?ËM§=pˆˆAÄ8xé1˜@záG®?Ë6’†,¡AÄ8ªé1˜@      ?Ë'$zÿAÄ8Üé1˜@…¸Që…?ËŠÕA…AÄ9é1˜@£×
+=p¤?Ë¡£–à$ªAÄ9@é1˜@™™™™™š?ÊÙyBC¾VAÄ9ré1˜@333333?ÊŠêÇ=eAÄ9¤é1˜@…¸Që…?ÊÉÕ—“HóAÄ9Öé1˜@£×
+=p¤?ÊáG®záAÄ:é1˜@áG®zá?ÊKilv2AÄ::é1˜@Â\(õÃ?Êø¥cÕšAÄ:lé1˜@záG®{?ÊÂ T¶r£AÄ:é1˜@G®záH?Êš³ni?\AÄ:Ğé1˜@      ?ÊcK×á¥AÄ;é1˜@®záG®?Ê#j:L†‘AÄ;4é1˜@…¸Që…?Ê>—§İAÄ;fé1˜@\(õÂ\?Ì(õÂ\)AÄ;˜é1˜@      ?Ëåº:[AÄ;Êé1˜@…¸Që…?ÊÉÕ—“HóAÄ;üé1˜@õÂ\(ö?Ëj*ºÒ¿AÄ<.é1˜@£×
+=p¤?Íupq¡¤AÄ<`é1˜@ÌÌÌÌÌÍ?Ë jËÒÀ–AÄ<’é1˜@      ?ÊcK×á¥AÄ<Äé1˜@¸Që…¸?Ìk­>_ÏvAÄ<öé1˜@\(õÂ?ÊÑ¨Âa8AÄ=(é1˜@G®záH?ÌÏ$ŸAÄ=Zé1˜@záG®{?Ëƒ6ñ»Õ/AÄ=Œé1˜@\(õÂ\?ËlOO5±»AÄ=¾é1˜@ë…¸Qì?Ë­¦,Ã»AÄ=ğé1˜@ffffff?ËsóúKûöAÄ>"é1˜@p£×
+=q?Êº(Æ(íAÄ>Té1˜@
+=p£×
+?Ë.Ü˜ÚË“AÄ>†é1˜@õÂ\(ö?Ëj*ºÒ¿AÄ>¸é1˜@=p£×
+=?ËUT{Ó¦AÄ>êé1˜@™™™™™š?ÊÙyBC¾VAÄ?é1˜@¸Që…?Ê{·©=AÄ?Né1˜@×
+=p£×?ÊCnu„“AÄ?€é1˜@™™™™™š?ÊÙyBC¾VAÄ?²é1˜@
+=p£×
+?Ë.Ü˜ÚË“AÄ?äé1˜@®záG®?ÊéÖ.ÏAÄ@é1˜@Që…¸R?Ê¢”@_ÃAÄ@Hé1˜@…¸Që…?ËŠÕA…AÄ@zé1˜@\(õÂ?ÊÑ¨Âa8AÄ@¬é1˜@¸Që…¸?Ê+nõäÔAÄ@Şé1˜@Që…¸R?Ì!‚E»ÿAÄAé1˜@
+=p£×
+?Êk=.Åc@AÄABé1˜@záG®?Ês,#q€`AÄAté1˜@õÂ\(ö?Ê[XxöqAÄA¦é1˜@ÌÌÌÌÌÍ?Ë¿îà¾%AÄAØé1˜@p£×
+=q?Êº(Æ(íAÄB
+é1˜@      ?Ë'$zÿAÄB<é1˜@¸Që…¸?Êğİ¼ŠRAÄBné1˜@      ?Ë'$zÿAÄB é1˜@\(õÂ?ÊÑ¨Âa8AÄBÒé1˜@×
+=p£×?ÊCnu„“AÄCé1˜@ÌÌÌÌÌÍ?Ë jËÒÀ–AÄC6é1˜@G®záH?ÉÒ±şŸY$AÄChé1˜@      ?É™™™™™šAÄCšé1˜@®záG®?Ê#j:L†‘AÄCÌé1˜@=p£×
+=?Ê’ĞFÓîWAÄCşé1˜@¸Që…?Ë>FDĞSHAÄD0é1˜@
+=p£×
+?Èc$z‹$¿AÄDbé1˜@ÌÌÌÌÌÍ?Ë jËÒÀ–AÄD”é1˜@      ?ÊcK×á¥AÄDÆé1˜@ÌÌÌÌÌÍ?Ê;q<5*AÄDøé1˜@®záG®?ÊéÖ.ÏAÄE*é1˜@\(õÂ?Ë’qvš°“AÄE\é1˜@
+=p£×
+?Êk=.Åc@AÄEé1˜@333333?ËM§=pˆˆAÄEÀé1˜@®záG®?ÊéÖ.ÏAÄEòé1˜@333333?ÊŠêÇ=eAÄF$é1˜@¸Që…?Ê{·©=AÄFVé1˜@\(õÂ?ÊÑ¨Âa8AÄFˆé1˜@Që…¸R?Ê¢”@_ÃAÄFºé1˜@…¸Që…?ÊÉÕ—“HóAÄFìé1˜@ÌÌÌÌÌÍ?Ë jËÒÀ–AÄGé1˜@×
+=p£×?ÊCnu„“AÄGPé1˜@¸Që…¸?Ê+nõäÔAÄG‚é1˜@333333?ÊŠêÇ=eAÄG´é1˜@p£×
+=q?ÉóÑóNAÄGæé1˜@®záG®?ÊéÖ.ÏAÄHé1˜@\(õÂ\?Êªr½áCÒAÄHJé1˜@\(õÂ?ÊÑ¨Âa8AÄH|é1˜@¸Që…¸?Êğİ¼ŠRAÄH®é1˜@(õÂ\)?ËE÷ÖŸi	AÄHàé1˜@
+=p£×
+?É¡ÉqbîÌAÄIé1˜@õÂ\(ö?Ê[XxöqAÄIDé1˜@…¸Që…?ÊÉÕ—“HóAÄIvé1˜@p£×
+=q?Êº(Æ(íAÄI¨é1˜@Që…¸R?Ê¢”@_ÃAÄIÚé1˜@…¸Që…?Ê>—§İAÄJé1˜@\(õÂ\?Éâêú?çXAÄJ>é1˜@×
+=p£×?ÊCnu„“AÄJpé1˜@£×
+=p¤?Êc	
+1AÄJ¢é1˜@Që…¸R?ÉÚÏÂ)6AÄJÔé1˜@záG®?É©ö¬—z’AÄKé1˜@záG®?Ês,#q€`AÄK8é1˜@×
+=p£×?ÊCnu„“AÄKjé1˜@\(õÂ?ÊM:æˆAÄKœé1˜@£×
+=p¤?ÊáG®záAÄKÎé1˜@záG®{?Éû-u ‘AÄL é1˜@333333?ÉG)Wòv[AÄL2é1˜@õÂ\(ö?Ê[XxöqAÄLdé1˜@¸Që…?Ê{·©=AÄL–é1˜@p£×
+=q?ÉóÑóNAÄLÈé1˜@\(õÂ\?Éâêú?çXAÄLúé1˜@ffffff?Ê²NéäÒÅAÄM,é1˜@×
+=p£×?É‰2
+;•ÈAÄM^é1˜@õÂ\(ö?É.9pqöAÄMé1˜@õÂ\(ö?Ê[XxöqAÄMÂé1˜@¸Që…?Ê{·©=AÄMôé1˜@¸Që…?É²!Mµ|¯AÄN&é1˜@áG®zá?ÊKilv2AÄNXé1˜@G®záH?Ë\ÿ‘fÛAÄNŠé1˜@ë…¸Qì?Ë­¦,Ã»AÄN¼é1˜@      ?ÈÉ~ô?rHAÄNîé1˜@G®záH?ÉÒ±şŸY$AÄO é1˜@×
+=p£×?Ë-ø ¿šAÄORé1˜@333333?ÊŠêÇ=eAÄO„é1˜@Që…¸R?ÉÚÏÂ)6AÄO¶é1˜@…¸Që…?ÊÉÕ—“HóAÄOèé1˜@záG®{?ÊÂ T¶r£AÄPé1˜@…¸Që…?ÊÉÕ—“HóAÄPLé1˜@¸Që…?Ê{·©=AÄP~é1˜@®záG®?Ê#j:L†‘AÄP°é1˜@
+=p£×
+?Ë.Ü˜ÚË“AÄPâé1˜@333333?ËM§=pˆˆAÄQé1˜@…¸Që…?Ê>—§İAÄQFé1˜@\(õÂ\?ÉW»¥ÿ$AAÄQxé1˜@áG®zá?ÊKilv2AÄQªé1˜@\(õÂ?ÊM:æˆAÄQÜé1˜@ffffff?Ê²NéäÒÅAÄRé1˜@záG®{?Éû-u ‘AÄR@é1˜@\(õÂ?Ér[ª¨AÄRré1˜@Që…¸R?Ê¢”@_ÃAÄR¤é1˜@…¸Që…?Ê>—§İAÄRÖé1˜@¸Që…?Ë>FDĞSHAÄSé1˜@
+=p£×
+?É¡ÉqbîÌAÄS:é1˜@\(õÂ\?ÉW»¥ÿ$AAÄSlé1˜@\(õÂ?ÊM:æˆAÄSé1˜@p£×
+=q?É` ¾. AÄSĞé1˜@Â\(õÃ?Ê3q;¢ınAÄTé1˜@…¸Që…?ÊÉÕ—“HóAÄT4é1˜@333333?ËM§=pˆˆAÄTfé1˜@¸Që…?Ë>FDĞSHAÄT˜é1˜@
+=p£×
+?É¡ÉqbîÌAÄTÊé1˜@333333?ÊŠêÇ=eAÄTüé1˜@¸Që…?É²!Mµ|¯AÄU.é1˜@Â\(õÃ?É€úM–NwAÄU`é1˜@\(õÂ?Ér[ª¨AÄU’é1˜@¸Që…?É²!Mµ|¯AÄUÄé1˜@áG®zá?ÊKilv2AÄUöé1˜@      ?É™™™™™šAÄV(é1˜@£×
+=p¤?ÊáG®záAÄVZé1˜@=p£×
+=?ÉÊ‘­; ’AÄVŒé1˜@ÌÌÌÌÌÍ?É‹¾Ëñ3AÄV¾é1˜@™™™™™š?Ép‚İ—	AÄVğé1˜@(õÂ\)?ÈÚe[xAÄW"é1˜@333333?ÈtQNàÊ¶AÄWTé1˜@…¸Që…?È–†ùáF¸AÄW†é1˜@×
+=p£×?É‰2
+;•ÈAÄW¸é1˜@…¸Që…?ÉhC%¿îAÄWêé1˜@Që…¸R?ÉÚÏÂ)6AÄXé1˜@£×
+=p¤?È7ÿQ¿AÄXNé1˜@G®záH?ÉOsÚ+*jAÄX€é1˜@p£×
+=q?Èşş½AÄX²é1˜@…¸Që…?Ê>—§İAÄXäé1˜@£×
+=p¤?Êc	
+1AÄYé1˜@\(õÂ\?ÉW»¥ÿ$AAÄYHé1˜@®záG®?Éx¿ê:úAÄYzé1˜@333333?ÉG)Wòv[AÄY¬é1˜@®záG®?È§|Ÿ±AÄYŞé1˜@Që…¸R?ÉÚÏÂ)6AÄZé1˜@…¸Që…?È–†ùáF¸AÄZBé1˜@×
+=p£×?É‰2
+;•ÈAÄZté1˜@\(õÂ\?ÉW»¥ÿ$AAÄZ¦é1˜@p£×
+=q?ÉóÑóNAÄZØé1˜@…¸Që…?È–†ùáF¸AÄ[
+é1˜@
+=p£×
+?É6Œ%ß6AÄ[<é1˜@¸Që…¸?É0½|SnAÄ[né1˜@záG®{?Éû-u ‘AÄ[ é1˜@ÌÌÌÌÌÍ?É‹¾Ëñ3AÄ[Òé1˜@ffffff?Éë©GOAÄ\é1˜@áG®zá?É%ãùk!·AÄ\6é1˜@ffffff?Èó¨½„–‘AÄ\hé1˜@®záG®?Éx¿ê:úAÄ\šé1˜@záG®{?È&§dU(AÄ\Ìé1˜@Që…¸R?Èë?°¹ıŒAÄ\şé1˜@™™™™™š?ÊY_6AÄ]0é1˜@záG®{?È&§dU(AÄ]bé1˜@\(õÂ\?ÉW»¥ÿ$AAÄ]”é1˜@G®záH?È|ã4}ÄAÄ]Æé1˜@=p£×
+=?ÈâÓÌM‚LAÄ]øé1˜@(õÂ\)?ÉºIW7?ìAÄ^*é1˜@®záG®?Éx¿ê:úAÄ^\é1˜@õÂ\(ö?ÈZ‰…“-AÄ^é1˜@Â\(õÃ?É€úM–NwAÄ^Àé1˜@\(õÂ?Ér[ª¨AÄ^òé1˜@záG®?É©ö¬—z’AÄ_$é1˜@=p£×
+=?ÈŒZIüAÄ_Vé1˜@×
+=p£×?È¸MåŠ¬AÄ_ˆé1˜@Â\(õÃ?È°S9ìAÄ_ºé1˜@záG®?ÈÑópûKAÄ_ìé1˜@záG®?ÈÑópûKAÄ`é1˜@333333?ÈtQNàÊ¶AÄ`Pé1˜@Që…¸R?Èë?°¹ıŒAÄ`‚é1˜@×
+=p£×?È¸MåŠ¬AÄ`´é1˜@ë…¸Qì?É‘g"¹=eAÄ`æé1˜@Â\(õÃ?ÇØ ‡Çe-AÄaé1˜@G®záH?ÉOsÚ+*jAÄaJé1˜@
+=p£×
+?É6Œ%ß6AÄa|é1˜@(õÂ\)?ÈÚe[xAÄa®é1˜@záG®?ÈÑópûKAÄaàé1˜@      ?ÈÉ~ô?rHAÄbé1˜@=p£×
+=?ÈŒZIüAÄbDé1˜@záG®{?ÈüõŒ­AÄbvé1˜@\(õÂ\?È…rœ<jAÄb¨é1˜@¸Që…?É>Ü¨á’AÄbÚé1˜@Â\(õÃ?È°S9ìAÄcé1˜@õÂ\(ö?ÈZ‰…“-AÄc>é1˜@ffffff?Èó¨½„–‘AÄcpé1˜@ë…¸Qì?É‘g"¹=eAÄc¢é1˜@™™™™™š?ÈŸ÷Z¹SAÄcÔé1˜@Â\(õÃ?È°S9ìAÄdé1˜@G®záH?È|ã4}ÄAÄd8é1˜@Që…¸R?ÈC-9póAÄdjé1˜@ë…¸Qì?Çé‘M	)fAÄdœé1˜@G®záH?È|ã4}ÄAÄdÎé1˜@záG®{?È&§dU(AÄe é1˜@p£×
+=q?Èşş½AÄe2é1˜@záG®{?È&§dU(AÄedé1˜@™™™™™š?ÇÆbÈ6@}AÄe–é1˜@=p£×
+=?Ä\È´lyAÄeÈé1˜                AÄeúé1˜?õÂ\(õÃ?½Ú¾ÉÛ²»AÄf,é1˜@™™™™™š?ÈŸ÷Z¹SAÄf^é1˜@
+=p£×
+?ÇˆRĞÿ3óAÄfé1˜@333333?ÈtQNàÊ¶AÄfÂé1˜@ë…¸Qì?ÈÁ”5c±AÄfôé1˜@Â\(õÃ?ÇØ ‡Çe-AÄg&é1˜@
+£×
+=p¤?Ç[™Pò#AÄgXé1˜@ffffff?Èó¨½„–‘AÄgŠé1˜@
+ffffff?Ç@šQ£AÄg¼é1˜@
+=p£×
+?ÇˆRĞÿ3óAÄgîé1˜@¸Që…¸?È@¦TÄt AÄh é1˜@=p£×
+=?ÈâÓÌM‚LAÄhRé1˜@\(õÂ?Ér[ª¨AÄh„é1˜@ë…¸Qì?Çé‘M	)fAÄh¶é1˜@\(õÂ\?Ç«İ” XAÄhèé1˜@£×
+=p¤?È7ÿQ¿AÄié1˜@ÌÌÌÌÌÍ?ÈIJuğW¬AÄiLé1˜@=p£×
+=?ÈŒZIüAÄi~é1˜@×
+=p£×?È¸MåŠ¬AÄi°é1˜@
+=p£×
+?ÇˆRĞÿ3óAÄiâé1˜@¸Që…?Èk¼g>í¨AÄjé1˜@G®záH?È|ã4}ÄAÄjFé1˜@záG®{?Éû-u ‘AÄjxé1˜@áG®zá?ÈQë…¸RAÄjªé1˜@™™™™™š?ÇÆbÈ6@}AÄjÜé1˜@
+=p£×
+=?Ç.‰†5¸€AÄké1˜@™™™™™š?Ép‚İ—	AÄk@é1˜@p£×
+=q?Ç´·ñg+DAÄkré1˜@
+õÂ\(ö?Çg¹Ñ[ÖAÄk¤é1˜@p£×
+=q?Èşş½AÄkÖé1˜@
+=p£×
+?Èc$z‹$¿AÄlé1˜@
+=p£×
+?Èc$z‹$¿AÄl:é1˜@™™™™™š?ÇÆbÈ6@}AÄllé1˜@…¸Që…?Ç½‰ŸAÄlé1˜@õÂ\(ö?É.9pqöAÄlĞé1˜@ë…¸Qì?Çé‘M	)fAÄmé1˜@      ?ÈÉ~ô?rHAÄm4é1˜@p£×
+=q?Ç´·ñg+DAÄmfé1˜@õÂ\(ö?ÈZ‰…“-AÄm˜é1˜@®záG®?È§|Ÿ±AÄmÊé1˜@
+=p£×
+?Èc$z‹$¿AÄmüé1˜@	…¸Që…?ÆÜKÍHAÄn.é1˜@®záG®?È§|Ÿ±AÄn`é1˜@Që…¸R?ÈC-9póAÄn’é1˜@®záG®?Éx¿ê:úAÄnÄé1˜@Që…¸R?Èë?°¹ıŒAÄnöé1˜@333333?ÇšãGé»AÄo(é1˜@õÂ\(ö?É.9pqöAÄoZé1˜@
+záG®{?ÇIuóYAÄoŒé1˜@
+=p£×
+?Èc$z‹$¿AÄo¾é1˜@¸Që…?Èk¼g>í¨AÄoğé1˜@…¸Që…?Ê>—§İAÄp"é1˜@£×
+=p¤?È7ÿQ¿AÄpTé1˜@£×
+=p¤?È7ÿQ¿AÄp†é1˜@¸Që…?Ç‘:ˆ6¼AÄp¸é1˜@
+áG®zá?Çvy>ÓZDAÄpêé1˜@¸Që…¸?È@¦TÄt AÄqé1˜@	®záG®?ÆîŞ­í[AÄqNé1˜@
+=p£×
+?Èc$z‹$¿AÄq€é1˜@      ?ÇòTÚ¹Ì;AÄq²é1˜@záG®?Çû4€'<AÄqäé1˜@ffffff?ÈöÚAÄré1˜@…¸Që…?Ç½‰ŸAÄrHé1˜@Â\(õÃ?ÇØ ‡Çe-AÄrzé1˜@      ?ÈÉ~ô?rHAÄr¬é1˜@333333?ÈtQNàÊ¶AÄrŞé1˜@Â\(õÃ?ÇØ ‡Çe-AÄsé1˜@Â\(õÃ?ÇØ ‡Çe-AÄsBé1˜@ÌÌÌÌÌÍ?É‹¾Ëñ3AÄsté1˜@\(õÂ?È/TÏIåAÄs¦é1˜@
+=p£×
+?ÇˆRĞÿ3óAÄsØé1˜@
+¸Që…¸?Çd’İTØAÄt
+é1˜@¸Që…¸?È@¦TÄt AÄt<é1˜@(õÂ\)?ÈÒ]Ü—àAÄtné1˜@
+záG®{?ÇIuóYAÄt é1˜@
+=p£×
+?ÇˆRĞÿ3óAÄtÒé1˜@	®záG®?ÆîŞ­í[AÄué1˜@
+Që…¸R?Ç7“­À˜hAÄu6é1˜@®záG®?ÇÏ3I%´AÄuhé1˜@¸Që…?Èk¼g>í¨AÄušé1˜@\(õÂ\?È…rœ<jAÄuÌé1˜@G®záH?Ç¢ÿåÿu AÄuşé1˜@™™™™™š?ÇÆbÈ6@}AÄv0é1˜@£×
+=p¤?È7ÿQ¿AÄvbé1˜@
+(õÂ\)?Ç%{ÖäkİAÄv”é1˜@
+      ?ÇUĞMáAÄvÆé1˜@£×
+=p¤?È7ÿQ¿AÄvøé1˜@¸Që…¸?È@¦TÄt AÄw*é1˜@ë…¸Qì?ÈÁ”5c±AÄw\é1˜@záG®?ÈÑópûKAÄwé1˜@×
+=p£×?È¸MåŠ¬AÄwÀé1˜@…¸Që…?Ç½‰ŸAÄwòé1˜@      ?ÇòTÚ¹Ì;AÄx$é1˜@
+=p£×
+?Èc$z‹$¿AÄxVé1˜@
+õÂ\(ö?Çg¹Ñ[ÖAÄxˆé1˜@(õÂ\)?ÈÒ]Ü—àAÄxºé1˜@ffffff?ÈöÚAÄxìé1˜@
+=p£×
+?ÇˆRĞÿ3óAÄyé1˜@£×
+=p¤?È7ÿQ¿AÄyPé1˜@(õÂ\)?ÈÒ]Ü—àAÄy‚é1˜@Â\(õÃ?ÇØ ‡Çe-AÄy´é1˜@ë…¸Qì?ÈÁ”5c±AÄyæé1˜@ffffff?ÈöÚAÄzé1˜@G®záH?ÉÒ±şŸY$AÄzJé1˜@ffffff?Èó¨½„–‘AÄz|é1˜@…¸Që…?È–†ùáF¸AÄz®é1˜@ë…¸Qì?Çé‘M	)fAÄzàé1˜@ffffff?ÈöÚAÄ{é1˜@\(õÂ?Ér[ª¨AÄ{Dé1˜@
+ffffff?Ç@šQ£AÄ{vé1˜@
+ÌÌÌÌÌÍ?Çm‡\$¨)AÄ{¨é1˜@…¸Që…?È–†ùáF¸AÄ{Úé1˜@ë…¸Qì?ÈÁ”5c±AÄ|é1˜@
+=p£×
+?Èc$z‹$¿AÄ|>é1˜@ë…¸Qì?Çé‘M	)fAÄ|pé1˜@ffffff?Èó¨½„–‘AÄ|¢é1˜@×
+=p£×?È¸MåŠ¬AÄ|Ôé1˜@ë…¸Qì?Çé‘M	)fAÄ}é1˜@
+=p£×
+?É¡ÉqbîÌAÄ}8é1˜@\(õÂ\?Ç«İ” XAÄ}jé1˜@G®záH?È|ã4}ÄAÄ}œé1˜@(õÂ\)?ÈÒ]Ü—àAÄ}Îé1˜@™™™™™š?ÈŸ÷Z¹SAÄ~ é1˜@
+áG®zá?Çvy>ÓZDAÄ~2é1˜@333333?ÈtQNàÊ¶AÄ~dé1˜@	333333?Æ·¾9Õ‡6AÄ~–é1˜@
+(õÂ\)?Ç%{ÖäkİAÄ~Èé1˜@™™™™™š?ÇÆbÈ6@}AÄ~úé1˜@™™™™™š?ÇÆbÈ6@}AÄ,é1˜@=p£×
+=?ÈâÓÌM‚LAÄ^é1˜@
+=p£×
+?É6Œ%ß6AÄé1˜@p£×
+=q?Èşş½AÄÂé1˜@ffffff?ÈöÚAÄôé1˜@G®záH?Ç¢ÿåÿu AÄ€&é1˜@(õÂ\)?ÉºIW7?ìAÄ€Xé1˜@™™™™™š?ÈŸ÷Z¹SAÄ€Šé1˜@Që…¸R?Èë?°¹ıŒAÄ€¼é1˜@ë…¸Qì?Çé‘M	)fAÄ€îé1˜@õÂ\(ö?ÈZ‰…“-AÄ é1˜@®záG®?ÇÏ3I%´AÄRé1˜@£×
+=p¤?ÉÒòµ!AÄ„é1˜@¸Që…?Èk¼g>í¨AÄ¶é1˜@ë…¸Qì?ÈÁ”5c±AÄèé1˜@Â\(õÃ?ÇØ ‡Çe-AÄ‚é1˜@333333?ÇšãGé»AÄ‚Lé1˜@¸Që…?É²!Mµ|¯AÄ‚~é1˜@™™™™™š?ÈŸ÷Z¹SAÄ‚°é1˜@…¸Që…?È–†ùáF¸AÄ‚âé1˜@(õÂ\)?ÈÚe[xAÄƒé1˜@
+=p£×
+?ÇˆRĞÿ3óAÄƒFé1˜@¸Që…¸?È@¦TÄt AÄƒxé1˜@\(õÂ?Ér[ª¨AÄƒªé1˜@	ë…¸Qì?Ç
+=p£×
+AÄƒÜé1˜@záG®?ÈÑópûKAÄ„é1˜@×
+=p£×?ÇàÊ‡çtZAÄ„@é1˜@ë…¸Qì?ÈÁ”5c±AÄ„ré1˜@ÌÌÌÌÌÍ?É‹¾Ëñ3AÄ„¤é1˜@áG®zá?ÈQë…¸RAÄ„Öé1˜@ÌÌÌÌÌÍ?É‹¾Ëñ3AÄ…é1˜@\(õÂ?Ér[ª¨AÄ…:é1˜@
+=p£×
+?É¡ÉqbîÌAÄ…lé1˜@…¸Që…?È–†ùáF¸AÄ…é1˜@™™™™™š?ÈŸ÷Z¹SAÄ…Ğé1˜@Që…¸R?ÈC-9póAÄ†é1˜@áG®zá?ÈQë…¸RAÄ†4é1˜@333333?ÉG)Wòv[AÄ†fé1˜@záG®?ÈÑópûKAÄ†˜é1˜@\(õÂ\?Ç«İ” XAÄ†Êé1˜@G®záH?ÉOsÚ+*jAÄ†üé1˜@õÂ\(ö?É.9pqöAÄ‡.é1˜@=p£×
+=?ÈâÓÌM‚LAÄ‡`é1˜@      ?ÊcK×á¥AÄ‡’é1˜@Â\(õÃ?È°S9ìAÄ‡Äé1˜@áG®zá?É%ãùk!·AÄ‡öé1˜@¸Që…?Èk¼g>í¨AÄˆ(é1˜@      ?ÈÉ~ô?rHAÄˆZé1˜@×
+=p£×?È¸MåŠ¬AÄˆŒé1˜@¸Që…?É>Ü¨á’AÄˆ¾é1˜@G®záH?È|ã4}ÄAÄˆğé1˜@áG®zá?É%ãùk!·AÄ‰"é1˜@p£×
+=q?É` ¾. AÄ‰Té1˜@záG®?ÈÑópûKAÄ‰†é1˜@333333?ÉÂnË“"İAÄ‰¸é1˜@záG®?Ês,#q€`AÄ‰êé1˜@záG®?ÈÑópûKAÄŠé1˜@záG®?É©ö¬—z’AÄŠNé1˜@záG®?É©ö¬—z’AÄŠ€é1˜@®záG®?Éx¿ê:úAÄŠ²é1˜@G®záH?ÉOsÚ+*jAÄŠäé1˜@Â\(õÃ?È°S9ìAÄ‹é1˜@™™™™™š?Ép‚İ—	AÄ‹Hé1˜@Â\(õÃ?Ê3q;¢ınAÄ‹zé1˜@
+=p£×
+?É6Œ%ß6AÄ‹¬é1˜@záG®?Ês,#q€`AÄ‹Şé1˜@…¸Që…?Ê>—§İAÄŒé1˜@×
+=p£×?É‰2
+;•ÈAÄŒBé1˜@\(õÂ?ÊM:æˆAÄŒté1˜@ë…¸Qì?ÈÁ”5c±AÄŒ¦é1˜@\(õÂ?Ér[ª¨AÄŒØé1˜@\(õÂ\?ÉW»¥ÿ$AAÄ
+é1˜@™™™™™š?ÈŸ÷Z¹SAÄ<é1˜@áG®zá?ÈQë…¸RAÄné1˜@záG®{?Éû-u ‘AÄ é1˜@¸Që…?Èk¼g>í¨AÄÒé1˜@ÌÌÌÌÌÍ?É‹¾Ëñ3AÄé1˜@™™™™™š?ÊÙyBC¾VAÄ6é1˜@ÌÌÌÌÌÍ?É‹¾Ëñ3AÄhé1˜@G®záH?ÉOsÚ+*jAÄšé1˜@£×
+=p¤?ÉÒòµ!AÄÌé1˜@záG®?É©ö¬—z’AÄşé1˜@£×
+=p¤?ÉÒòµ!AÄ0é1˜@™™™™™š?ÇÆbÈ6@}AÄbé1˜@¸Që…?É²!Mµ|¯AÄ”é1˜@=p£×
+=?ÈâÓÌM‚LAÄÆé1˜@…¸Që…?Ê>—§İAÄøé1˜@ë…¸Qì?É‘g"¹=eAÄ*é1˜?ùë…¸Qì?ÀJ¯|ÿr¼AÄ\é1˜                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        XTENSION= 'BINTABLE'           / binary table extension                         BITPIX  =                    8 / 8-bit bytes                                    NAXIS   =                    2 / 2-dimensional binary table                     NAXIS1  =                   16 / width of table in bytes                        NAXIS2  =                    9 / number of rows in table                        PCOUNT  =                    0 / size of special data area                      GCOUNT  =                    1 / one data group (required keyword)              TFIELDS =                    2 / number of fields in each row                   TTYPE1  = 'START   '           / Start Time of GTI                              TFORM1  = 'D       '           / data format of field: 8-byte DOUBLE            TUNIT1  = 's       '           / physical unit of field                         TTYPE2  = 'STOP    '           / End Time of GTI                                TFORM2  = 'D       '           / data format of field: 8-byte DOUBLE            TUNIT2  = 's       '           / physical unit of field                         EXTNAME = 'STDGTI04'           / The name of this table                         EXTVER  =                    1 / Extension version                              TELESCOP= 'XMM     '           / XMM mission                                    INSTRUME= 'EPN     '           / EPIC p-n Instrument                            DATATYPE= 'IMAGE.EL'           / Type of data                                   OBS_ID  = '0840920201'         / Observation identifier                         EXP_ID  = '0840920201001'      / Exposure identifier                            QUADRANT=                    1 / Quadrant ID                                    CCDID   =                    0 / CCD ID                                         QUADMODE=                    0 / Quadrant Mode                                  CCDMODE =                    3 / CCD Mode                                       FRMTIME = 5.67180000000000E+00 / [ms] Nominal frame time                        WINDOWX0=                    1 / X coordinate of bottom left corner of window   WINDOWY0=                  137 / Y coordinate of bottom left corner of window   WINDOWDX=                   64 / Size, along x-axis, of window                  WINDOWDY=                   64 / Size, along y-axis, of window                  DATE-OBS= '2019-05-07T21:24:36' / Exposure Start Time                           DATE-END= '2019-05-09T10:11:56' / Exposure End Time                             F1294   =                    0 / Quadrant wait states                           EXPIDSTR= 'S001    '           / Exposure identifier (Xnnn)                     DATAMODE= 'IMAGING '           / Instrument mode (IMAGING, TIMING, FAST, etc.)  SUBMODE = 'PrimeSmallWindow'   / Readout submode                                DATE_OBS= '2019-05-07T21:15:32.000' / Date observations were made               DATE_END= '2019-05-09T10:15:51.000' / Date observations ended                   DURATION= 1.33219000000000E+05 / [s] Duration of observation                    EXPSTART= '2019-05-07T21:24:36' / Start Time (UTC) of exposure                  EXPSTOP = '2019-05-09T10:11:56' / End Time (UTC) of exposure                    OBSSTART= '2019-05-07T21:15:32.000' / Date observation was started              OBSSTOP = '2019-05-09T10:15:51.000' / Date observation was stopped              REVOLUT =                 3555 / XMM revolution number                          BPT_CODE= '2_000_BAD'          / BPT_CODE F1529_F1530_F1528                     SRCPOS  =                  191 / [pixel] Assumed RAWY source position for fast mODFLATEX= '3555\_0840920201\_PNS001' / ODF identifier                           XMMEA_3 = '(FLAG & 0x8) != 0'  / ON_OFFSET_COLUMN                               XMMEA_4 = '(FLAG & 0x10) != 0' / NEXT_TO_OFFSET_COLUMN                          XMMEA_11= '(FLAG & 0x800) != 0' / IN_SPOILED_FRAME                              XMMEA_17= '(FLAG & 0x20000) != 0' / IN_BAD_FRAME                                XMMEA_25= '(FLAG & 0x2000000) != 0' / OUT_OF_CCD_WINDOW                         XMMEA_20= '(FLAG & 0x100000) != 0' / MIP_ASSOCIATED                             XMMEA_EP= '(FLAG & 0xcfa0000) == 0' / Select good PN events                     TIMESYS = 'TT      '           / XMM time will be TT (Terrestial Time)          MJDREF  = 5.08140000000000E+04 / [d] 1998-01-01T00:00:00 (TT) expressed in MJD (TIMEZERO=                    0 / Clock correction (if not zero)                 TIMEUNIT= 's       '           / All times in s unless specified otherwise      CLOCKAPP=                    T / Clock correction applied                       TIMEREF = 'LOCAL   '           / Reference location of photon arrival times     TASSIGN = 'SATELLITE'          / Location of time assignment                    TRESET  = 5.28710520248850E+08 / [s] Reset time offset added to PN times        TSTART  = 6.73651543821826E+08 / Start time of first frame                      TSTOP   = 6.73783983427402E+08 / End time of last frame                         TELAPSE = 1.32439605576456E+05 / [s] Time elapsed between TSTART and TSTOP      MIP_THRS=                 3000 / maximum PHA for non-MIPs                       MIP_METH= 'ONBOARD '           / method to handle MIPs                          QUAL_MAX=                    0 / maximum allowed quality                        CCDSMODE=                   22 / CCD sub-mode                                   JUMP_TOL= 4.40000000000000E+01 / [FTFINE] OAL tolerance for time jump handling  JUMPLARG=                    0 / OAL number of time jumps /= 1s                 TASK_RUN= '20250723155958.619' / time when epframes was run                     HK_TMP_B= '------------------' / - Begin of selected list of HK parameters -----F1030   =            144941023 / [s] Coarse time reset                          F1052   =                32400 / [s] Time wrap reset                            AX_FC0  = 7.10099995136261E-01 / mode dependent constant livetime               AX_FC3  = 1.00000000000000E+00 / chopper dependent constant livetime            AN_MAXFR=                   20 / An_MAXFRC F1538 F1638 F1738 F1838              AN_CHOP =                    0 / An_CHOP   F1534 F1634 F1734 F1834              AN_CMCOR=                  512 / An_CMCORR F1525 F1625 F1725 F1825              AN_CMLOT=                  532 / An_CMLOTH F1515 F1516 F1517 F1615 F1616 F1617..AN_MAXMI=                   63 / An_MAXMIP F1527 F1627 F1727 F1827              AN_MIP  =                 3512 / AN_MIP    F1526 F1626 F1726 F1826              AN_EAMIP=                    1 / An_EAMIPSEL F1536 F1636 F1736 F1836            AN_SENDM= 'NO MIP CORR.'       / An_SENDMODE F1535 F1635 F1735 F1835            AN_DSLIN= 0.00000000000000E+00 / An_DSLINC F1330 F1375 F1420 F1465              AX_QCCDS=                  144 / An_CCDSWISTAT + QUADSEL F1077 F1076 F1075 F1074GAINCAME= 'HIGH    '           / ECACHn_GAINCAME F1227 F1226 F1225 F1234 F1233..FD130   = 'MEDIUM  '           / derived filter FD130                           F1122MIN= 2.32391998291016E+02 / [deg] H_CE_FWSPOS_MIN F1122                    F1122MAX= 2.34067993164062E+02 / [deg] H_CE_FWSPOS_MAX F1122                    F1122AVE= 2.33229980468750E+02 / [deg] H_CE_FWSPOS_AVE F1122                    F1128MIN= -9.01671829223633E+01 / [deg C] H_CE_TTMPFPF_MIN F1128                F1128MAX= -8.97307739257812E+01 / [deg C] H_CE_TTMPFPF_MAX F1128                F1128AVE= -8.99572219848633E+01 / [deg C] H_CE_TTMPFPF_AVE F1128                F1128OMI= -8.97307739257812E+01 / [deg C] H_OT_TTMPFPF_MIN F1128                F1128OMA= -8.96216735839844E+01 / [deg C] H_OT_TTMPFPF_MAX F1128                F1128OAV= -8.97089385986328E+01 / [deg C] H_OT_TTMPFPF_AVE F1128                F1123MIN= 6.74787235260010E+00 / [deg C] H_CE_FWTEMP1_MIN F1123                 F1123MAX= 1.03346996307373E+01 / [deg C] H_CE_FWTEMP1_MAX F1123                 F1123AVE= 8.72749710083008E+00 / [deg C] H_CE_FWTEMP1_AVE F1123                 F1124MIN= 4.93453407287598E+00 / [deg C] H_CE_FWTEMP2_MIN F1124                 F1124MAX= 9.41618824005127E+00 / [deg C] H_CE_FWTEMP2_MAX F1124                 F1124AVE= 6.95415830612183E+00 / [deg C] H_CE_FWTEMP2_AVE F1124                 F1002MIN= 1.35119998455048E+00 / [deg C] D_P_S_TEMP1_MIN F1002                  F1002MAX= 2.99959993362427E+00 / [deg C] D_P_S_TEMP1_MAX F1002                  F1002AVE= 1.82018697261810E+00 / [deg C] D_P_S_TEMP1_AVE F1002                  F1003MIN= 2.99959993362427E+00 / [deg C] D_P_S_TEMP2_MIN F1003                  F1003MAX= 4.77479982376099E+00 / [deg C] D_P_S_TEMP2_MAX F1003                  F1003AVE= 3.43856120109558E+00 / [deg C] D_P_S_TEMP2_AVE F1003                  F1070MIN= -1.85000002384186E+00 / [deg C] C_CE_TEMPBOX_MIN F1070                F1070MAX= -1.19999997317791E-01 / [deg C] C_CE_TEMPBOX_MAX F1070                F1070AVE= -1.81608155369759E-01 / [deg C] C_CE_TEMPBOX_AVE F1070                F1186MIN= 3.27500000000000E+01 / [deg C] V_VC_TEMP1_MIN F1186                   F1186MAX= 3.44799995422363E+01 / [deg C] V_VC_TEMP1_MAX F1186                   F1186AVE= 3.27580413818359E+01 / [deg C] V_VC_TEMP1_AVE F1186                   F1187MIN= 1.89099998474121E+01 / [deg C] V_VC_TEMP2_MIN F1187                   F1187MAX= 2.06399993896484E+01 / [deg C] V_VC_TEMP2_MAX F1187                   F1187AVE= 1.89118633270264E+01 / [deg C] V_VC_TEMP2_AVE F1187                   F1574AVE= 1.92501087188721E+01 / [deg C] E_C0_TEMPEA1_AVE F1574                 F1674AVE= 2.12142734527588E+01 / [deg C] E_C1_TEMPEA1_AVE F1674                 F1774AVE= 2.01437377929688E+01 / [deg C] E_C2_TEMPEA1_AVE F1774                 F1874AVE= 2.35568370819092E+01 / [deg C] E_C3_TEMPEA1_AVE F1874                 F1576AVE= 1.55545892715454E+01 / [deg C] E_C0_TEMPQB1_AVE F1576                 F1676AVE= 1.74800624847412E+01 / [deg C] E_C1_TEMPQB1_AVE F1676                 F1776AVE= 1.55523300170898E+01 / [deg C] E_C2_TEMPQB1_AVE F1776                 F1876AVE= 1.47482976913452E+01 / [deg C] E_C3_TEMPQB1_AVE F1876                 TEA1_MIN= 1.50352001190186E+01 / [deg C] E_Cx_TEMPEA1_MIN F1574 F1674 F1774 F187TEA1_MAX= 2.50948009490967E+01 / [deg C] E_Cx_TEMPEA1_MAX F1574 F1674 F1774 F187TEA1_AVE= 2.12142734527588E+01 / [deg C] E_Cx_TEMPEA1_AVE F1574 F1674 F1774 F187TQB1_MIN= 1.60354595184326E+01 / [deg C] E_Cx_TEMPQB1_MIN F1576 F1676 F1776 F187TQB1_MAX= 1.93588542938232E+01 / [deg C] E_Cx_TEMPQB1_MAX F1576 F1676 F1776 F187TQB1_AVE= 1.74800624847412E+01 / [deg C] E_Cx_TEMPQB1_AVE F1576 F1676 F1776 F187T4027MIN= 5.31250000000000E+00 / [deg C] TH_UTT_TT+X-Z_MIN T4027                T4027MAX= 7.50000000000000E+00 / [deg C] TH_UTT_TT+X-Z_MAX T4027                T4027AVE= 6.83663845062256E+00 / [deg C] TH_UTT_TT+X-Z_AVE T4027                T4028MIN= 5.31250000000000E+00 / [deg C] TH_UTT_TT+X-Z_MIN T4028                T4028MAX= 7.50000000000000E+00 / [deg C] TH_UTT_TT+X-Z_MAX T4028                T4028AVE= 6.83663845062256E+00 / [deg C] TH_UTT_TT+X-Z_AVE T4028                T4039MIN= 0.00000000000000E+00 / [deg C] TH_U+X_EPCE_MIN T4039                  T4039MAX= 8.82352948188782E-01 / [deg C] TH_U+X_EPCE_MAX T4039                  T4039AVE= 3.20878535509109E-01 / [deg C] TH_U+X_EPCE_AVE T4039                  T4040MIN= 5.88235318660736E-01 / [deg C] TH_U+X_EPCH_MIN T4040                  T4040MAX= 2.64705872535706E+00 / [deg C] TH_U+X_EPCH_MAX T4040                  T4040AVE= 1.90314233303070E+00 / [deg C] TH_U+X_EPCH_AVE T4040                  T4041MIN= 1.17647063732147E+00 / [deg C] TH_U+X_EPDH_MIN T4041                  T4041MAX= 2.05882358551025E+00 / [deg C] TH_U+X_EPDH_MAX T4041                  T4041AVE= 1.42445743083954E+00 / [deg C] TH_U+X_EPDH_AVE T4041                  T4042MIN= 9.37500000000000E+00 / [deg C] TH_U+X_EPEA_MIN T4042                  T4042MAX= 1.36666669845581E+01 / [deg C] TH_U+X_EPEA_MAX T4042                  T4042AVE= 1.27345266342163E+01 / [deg C] TH_U+X_EPEA_AVE T4042                  T4043MIN= 1.13333330154419E+01 / [deg C] TH_U+X_EPVC_MIN T4043                  T4043MAX= 1.16666669845581E+01 / [deg C] TH_U+X_EPVC_MAX T4043                  T4043AVE= 1.14676666259766E+01 / [deg C] TH_U+X_EPVC_AVE T4043                  T4044MIN= 1.00000000000000E+01 / [deg C] TH_U-X_FPA-Z_MIN T4044                 T4044MAX= 1.46666669845581E+01 / [deg C] TH_U-X_FPA-Z_MAX T4044                 T4044AVE= 1.35821714401245E+01 / [deg C] TH_U-X_FPA-Z_AVE T4044                 T4045MIN= 5.00000000000000E+00 / [deg C] TH_U-X_FPA+Z_MIN T4045                 T4045MAX= 5.62500000000000E+00 / [deg C] TH_U-X_FPA+Z_MAX T4045                 T4045AVE= 5.27792358398438E+00 / [deg C] TH_U-X_FPA+Z_AVE T4045                 T4046MIN= 6.56250000000000E+00 / [deg C] TH_U+X_PDU_MIN T4046                   T4046MAX= 7.50000000000000E+00 / [deg C] TH_U+X_PDU_MAX T4046                   T4046AVE= 6.84145259857178E+00 / [deg C] TH_U+X_PDU_AVE T4046                   T4053MIN= 5.93750000000000E+00 / [deg C] TH_U+X_RAE1_MIN T4053                  T4053MAX= 1.10000000000000E+01 / [deg C] TH_U+X_RAE1_MAX T4053                  T4053AVE= 1.00076103210449E+01 / [deg C] TH_U+X_RAE1_AVE T4053                  T4055MIN= 7.18750000000000E+00 / [deg C] TH_U-X_RDE1_1_MIN T4055                T4055MAX= 1.10000000000000E+01 / [deg C] TH_U-X_RDE1_1_MAX T4055                T4055AVE= 9.94019508361816E+00 / [deg C] TH_U-X_RDE1_1_AVE T4055                IGRA_MIN= 2.31725096702576E+00 / [micro A] E_Cx_IGRAy_MIN F1571 F1572 F1573 F167IGRA_MAX= 3.47475290298462E+00 / [micro A] E_Cx_IGRAy_MAX F1571 F1572 F1573 F167IGRA_AVE= 2.41303586959839E+00 / [micro A] E_Cx_IGRAy_AVE F1571 F1572 F1573 F167IVSSAMIN= 4.05770988464355E+01 / [mA] E_Cx_IVSSA_MIN F1257 F1258 F1259 F1260    IVSSAMAX= 4.11670989990234E+01 / [mA] E_Cx_IVSSA_MAX F1257 F1258 F1259 F1260    IVSSAAVE= 4.08749656677246E+01 / [mA] E_Cx_IVSSA_AVE Fs257 F1258 F1259 F1260    IVDDAMIN= 4.23125648498535E+01 / [mA] E_Cx_IVDDA_MIN F1566 F1666 F1766 F1866    IVDDAMAX= 4.26075668334961E+01 / [mA] E_Cx_IVDDA_MAX F1566 F1666 F1766 F1866    IVDDAAVE= 4.25654830932617E+01 / [mA] E_Cx_IVDDA_AVE F1566 F1666 F1766 F1866    UHV_MIN = -1.58999099731445E+02 / [V] V_VC_UHV_MIN F1198 F1199 F1200 F1201      UHV_MAX = -1.56749710083008E+02 / [V] V_VC_UHV_MAX F1198 F1199 F1200 F1201      UHV_AVE = -1.56758422851562E+02 / [V] V_VC_UHV_AVE F1198 F1199 F1200 F1201      BPX_OCV = 'nom6    '           / BadPixelMap + Offset Correction Vector Setup   SETUPSAS= 'TTT     '           / ODF HK CCF input status words                  OT_START= '2019-05-07T21:20:18' / Start Time (UTC) of offset table calculation  OT_STOP = '2019-05-07T21:22:50' / End Time (UTC) of offset table calculation    OT_CHOP =                   16 / An_CHOP   F1534 F1634 F1734 F1834              OT_CMCOR=                    0 / An_CMCORR F1525 F1625 F1725 F1825              OT_CMLOT=                    0 / An_CMLOTH F1515 F1516 F1517 F1615 F1616 F1617..OT_MAXMI=                    5 / An_MAXMIP F1527 F1627 F1727 F1827              OT_MIP  =                 3000 / An_MIP    F1526 F1626 F1726 F1826              OT_EAMIP=                    0 / An_EAMIPSEL F1536 F1636 F1736 F1836            OT_SENDM= 'NO MIP CORR.'       / An_SENDMODE F1535 F1635 F1735 F1835            FROFFMAP=                  100 / Number of frames for offset map calculation    MCOFFMAP= 'OFF     &'          / Status of median correction for offset map calcOTFILTER= 'Medium  '           / Filter during offset map calculation           DLIMEAN2= 3.76424500000000E+04 / Mean DLI value of inner CCD columns            DLIMEDI2= 3.76860000000000E+04 / Median DLI value of inner CCD columns          DLIMIN  = 0.00000000000000E+00 / Minimum of DLI values of inner CCD columns     DLIMAX  = 0.00000000000000E+00 / Maximum of DLI values of inner CCD columns     DLIADEV = 0.00000000000000E+00 / Absolute deviation of DLI values of inner CCD cDLISDEV = 0.00000000000000E+00 / Standard deviation of DLI values of inner CCD cDLISKEW = 0.00000000000000E+00 / Skew of DLI values of inner CCD columns        DLIKURT = 0.00000000000000E+00 / Kurtosis of DLI values of inner CCD columns    FRAMETIM= 5.67180000000000E+00 / [ms] nominal frame time                        HK_TMP_E= '------------------' / -- End of selected list of HK parameters ------MIPCOLN =              2555651 / Number of MIP events                           WRGAMPLI=                    0 / Number of events with negative PHA             WRGCOORD=                    0 / Number of events with wrong coordinates        WRGORDER=                    2 / Number of frames in wrong readout order        WRGTIME =                    0 / Number of frames in wrong time order           WRGCOARS=                  547 / Number of frames with FFFF coarse time         FRAMEBAD=                    2 / Number of bad frames                           FRAMETOT=              3540433 / Total number of input frames                   EMPTYFRM= 'enabled '           / Handling of empty frames                       MASKX0  =                    0 / X coordinate of bottom left corner of mask     MASKY0  =                    0 / Y coordinate of bottom left corner of mask     MASKDX  =                    0 / Size, along x-axis, of mask                    MASKDY  =                    0 / Size, along y-axis, of mask                    MASKCCD =                    4 / CCD where mask is located in                   PHASEBEG= 9.55509880504906E-02 / Start time orbital phase                       PHASEEND= 8.63380041855180E-01 / End time orbital phase                         DELTAP_G= 2.80069800745913E+02 / [Hz] EPIC-pn oscillator shift from HK values   FILTER  = 'Medium  '           / Filter ID                                      TIMEDEL = 3.98120004683733E-03 / [s] Length of exposure entry interval          HDUCLASS= 'OGIP    '           / File conforms to OGIP/GSFC conventions         HDUCLAS1= 'GTI     '           / File contains Good Time Intervals              HDUCLAS2= 'STANDARD'           / File contains Good Time Intervals              END                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             AÄ«é1•AÄ—¼eÆAÄ—¼›–AÄÆ2€z#AÄÆ4„¨AÄÆZ|8gAÄÆ[%AÄÊCF]ìAÄÊJĞÙAÄ
+XAÄ
+|ûãAÄDT*k?AÄDT›VAÄS´eÜAÄS´Í®.AÄeÑT]AÄf3õRoAÄW¸âÕ                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
