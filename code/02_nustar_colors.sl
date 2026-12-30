@@ -178,7 +178,7 @@ define s_c() {
 	xb = sitar_rebin_rate(xtb,600,xrb,xrb_e;delgap, usr_bin=xa);
 	xcon = struct{rate, err, time};
 	xcon.rate = (xa.rate+xb.rate) / 2;
-	xcon.err = sqrt(xa.err^2+xb.err^2);
+	xcon.err = sqrt(xa.err^2+xb.err^2)/2;
 	xcon.time = ((xa.bin_lo+xa.bin_hi) / 2 + (xb.bin_lo+xb.bin_hi) / 2) / 2;
 	(yta,yra,yra_e) = fits_read_col(NGC_DATA+"/90501623002/event_cl2/nu_99_188_A01_sr.lc", "time", "rate", "error");
 	(ytb,yrb,yrb_e) = fits_read_col(NGC_DATA+"/90501623002/event_cl2/nu_99_186_B01_sr.lc", "time", "rate", "error");
@@ -186,7 +186,7 @@ define s_c() {
 	yb = sitar_rebin_rate(ytb,600,yrb,yrb_e;delgap, usr_bin=ya);
 	ycon = struct{rate,err, time};
 	ycon.rate = (ya.rate+yb.rate) / 2;
-	ycon.err = sqrt(ya.err^2+yb.err^2);
+	ycon.err = sqrt(ya.err^2+yb.err^2)/2;
 	ycon.time = ((ya.bin_lo+ya.bin_hi) / 2 + (yb.bin_lo+yb.bin_hi) / 2) / 2;
 	(zta,zra,zra_e) = fits_read_col(NGC_DATA+"/90501623002/event_cl2/nu_189_1909_A01_sr.lc", "time", "rate", "error");
 	(ztb,zrb,zrb_e) = fits_read_col(NGC_DATA+"/90501623002/event_cl2/nu_187_1909_B01_sr.lc", "time", "rate", "error");
@@ -194,7 +194,7 @@ define s_c() {
 	zb = sitar_rebin_rate(ztb,600,zrb,zrb_e;delgap, usr_bin=za);
 	zcon = struct{rate,err,time};
 	zcon.rate = (za.rate+zb.rate) / 2;
-	zcon.err = sqrt(za.err^2+zb.err^2);
+	zcon.err = sqrt(za.err^2+zb.err^2)/2;
 	zcon.time = ((za.bin_lo+za.bin_hi) / 2 + (zb.bin_lo+zb.bin_hi) / 2) / 2;
 	
 	% Observation 60160371002 defined below
@@ -204,7 +204,7 @@ define s_c() {
 	b_xb = sitar_rebin_rate(b_xtb,300,b_xrb,b_xrb_e;delgap, usr_bin=b_xa);
 	b_xcon = struct{rate,err,time};
 	b_xcon.rate = (b_xa.rate + b_xb.rate) / 2;
-	b_xcon.err = sqrt(b_xa.err^2+b_xb.err^2);
+	b_xcon.err = sqrt(b_xa.err^2+b_xb.err^2)/2;
 	b_xcon.time = ((b_xa.bin_lo+b_xa.bin_hi) / 2 + (b_xb.bin_lo+b_xb.bin_hi) / 2) / 2;
 	(b_yta,b_yra,b_yra_e) = fits_read_col(NGC_DATA+"/60160371002/event_cl2/nu_98_187_A01_sr.lc", "time", "rate", "error");
 	(b_ytb, b_yrb, b_yrb_e) = fits_read_col(NGC_DATA+"/60160371002/event_cl2/nu_97_185_B01_sr.lc", "time", "rate", "error");
@@ -212,7 +212,7 @@ define s_c() {
 	b_yb = sitar_rebin_rate(b_ytb,300,b_yrb,b_yrb_e;delgap, usr_bin=b_ya);
 	b_ycon = struct{rate,err,time};
 	b_ycon.rate = (b_ya.rate + b_yb.rate) / 2;
-	b_ycon.err = sqrt(b_ya.err^2+b_yb.err^2);
+	b_ycon.err = sqrt(b_ya.err^2+b_yb.err^2)/2;
 	b_ycon.time = ((b_ya.bin_lo+b_ya.bin_hi) / 2 + (b_yb.bin_lo+b_yb.bin_hi) / 2) / 2;
 	(b_zta,b_zra,b_zra_e) = fits_read_col(NGC_DATA+"/60160371002/event_cl2/nu_188_1909_A01_sr.lc", "time", "rate", "error");
 	(b_ztb,b_zrb, b_zrb_e) = fits_read_col(NGC_DATA+"/60160371002/event_cl2/nu_186_1909_B01_sr.lc", "time", "rate", "error");
@@ -220,59 +220,59 @@ define s_c() {
 	b_zb = sitar_rebin_rate(b_ztb,300,b_zrb,b_zrb_e; delgap, usr_bin=b_za);
 	b_zcon = struct{rate,err,time};
 	b_zcon.rate = (b_za.rate+b_zb.rate) / 2;
-	b_zcon.err = sqrt(b_za.err^2+b_zb.err^2);
+	b_zcon.err = sqrt(b_za.err^2+b_zb.err^2)/2;
 	b_zcon.time = ((b_za.bin_lo+b_za.bin_hi) / 2 + (b_zb.bin_lo+b_zb.bin_hi) / 2) / 2;
 	
 	% 90501623002 colors are defined below.
 	cxy = struct{cons,err,time};
 	cxy.cons = (xcon.rate-ycon.rate)/(xcon.rate+ycon.rate);
-	cxy.err = 2/(xcon.rate + ycon.rate)^2*(ycon.rate^2*xcon.err^2+xcon.rate^2*ycon.err^2)^1/2;
+	cxy.err = 2/(xcon.rate + ycon.rate)^2*sqrt(ycon.rate^2*xcon.err^2+xcon.rate^2*ycon.err^2);
 	cxy.time = (xcon.time+ycon.time) / 2;
 	cyx = struct{cons,err,time};
 	cyx.cons = (ycon.rate-xcon.rate)/(ycon.rate+xcon.rate);
-	cyx.err =  2/(ycon.rate+xcon.rate)^2*(xcon.rate^2*ycon.err^2+ycon.rate^2*xcon.err^2)^1/2;
+	cyx.err =  2/(ycon.rate+xcon.rate)^2*sqrt(xcon.rate^2*ycon.err^2+ycon.rate^2*xcon.err^2);
 	cyx.time = (ycon.time+xcon.time) / 2;
 	cyz = struct{cons,err,time};
 	cyz.cons = (ycon.rate-zcon.rate)/(ycon.rate+zcon.rate);
-	cyz.err = 2/(ycon.rate+zcon.rate)^2*(zcon.rate^2*ycon.err^2+ycon.rate^2*zcon.err^2)^1/2;
+	cyz.err = 2/(ycon.rate+zcon.rate)^2*sqrt(zcon.rate^2*ycon.err^2+ycon.rate^2*zcon.err^2);
 	cyz.time = (ycon.time+zcon.time) / 2;
 	czy = struct{cons,err,time};
 	czy.cons = (zcon.rate-ycon.rate)/(zcon.rate+ycon.rate);
-	czy.err = 2/(zcon.rate+ycon.rate)^2*(ycon.rate^2*zcon.err^2+zcon.rate^2*ycon.err^2)^1/2;
+	czy.err = 2/(zcon.rate+ycon.rate)^2*sqrt(ycon.rate^2*zcon.err^2+zcon.rate^2*ycon.err^2);
 	czy.time = (zcon.time+ycon.time) / 2;
 	cxz = struct{cons,err,time};
 	cxz.cons = (xcon.rate-zcon.rate)/(xcon.rate+zcon.rate);
-	cxz.err = 2/(xcon.rate+zcon.rate)^2*(zcon.rate^2*xcon.err^2+xcon.rate^2*zcon.err^2)^1/2;
+	cxz.err = 2/(xcon.rate+zcon.rate)^2*sqrt(zcon.rate^2*xcon.err^2+xcon.rate^2*zcon.err^2);
 	cxz.time = (xcon.time+zcon.time) / 2;
 	czx = struct{cons,err,time};
 	czx.cons = (zcon.rate-xcon.rate)/(zcon.rate+xcon.rate);
-	czx.err = 2/(zcon.rate+xcon.rate)^2*(xcon.rate^2*zcon.err^2+zcon.rate^2*xcon.err^2)^1/2;
+	czx.err = 2/(zcon.rate+xcon.rate)^2*sqrt(xcon.rate^2*zcon.err^2+zcon.rate^2*xcon.err^2);
 	czx.time = (zcon.time+xcon.time) / 2;
 	
 	% Observation 60160371002 colors
 	b_cxy = struct{cons,err,time};
 	b_cxy.cons = (b_xcon.rate-b_ycon.rate)/(b_xcon.rate+b_ycon.rate);
-	b_cxy.err = 2/(b_xcon.rate+b_ycon.rate)^2*(b_ycon.rate^2*b_xcon.err^2+b_xcon.rate^2*b_ycon.err^2)^1/2;
+	b_cxy.err = 2/(b_xcon.rate+b_ycon.rate)^2*sqrt(b_ycon.rate^2*b_xcon.err^2+b_xcon.rate^2*b_ycon.err^2);
 	b_cxy.time = (b_xcon.time+b_ycon.time) / 2;
 	b_cyx = struct{cons,err,time};
 	b_cyx.cons = (b_ycon.rate-b_xcon.rate)/(b_ycon.rate+b_xcon.rate);
-	b_cyx.err = 2/(b_ycon.rate+b_xcon.rate)^2*(b_xcon.rate^2*b_ycon.err^2+b_ycon.rate^2*b_xcon.err^2)^1/2;
+	b_cyx.err = 2/(b_ycon.rate+b_xcon.rate)^2*sqrt(b_xcon.rate^2*b_ycon.err^2+b_ycon.rate^2*b_xcon.err^2);
 	b_cyx.time = (b_ycon.time+b_xcon.time) / 2;
 	b_cyz = struct{cons,err,time};
 	b_cyz.cons = (b_ycon.rate-b_zcon.rate)/(b_ycon.rate+b_zcon.rate);
-	b_cyz.err = 2/(b_ycon.rate+b_zcon.rate)^2*(b_zcon.rate^2*b_ycon.err^2+b_ycon.rate^2*b_zcon.err^2)^1/2;
+	b_cyz.err = 2/(b_ycon.rate+b_zcon.rate)^2*sqrt(b_zcon.rate^2*b_ycon.err^2+b_ycon.rate^2*b_zcon.err^2);
 	b_cyz.time = (b_ycon.time+b_zcon.time) / 2;
 	b_czy = struct{cons,err,time};
 	b_czy.cons = (b_zcon.rate-b_ycon.rate)/(b_zcon.rate+b_ycon.rate);
-	b_cxy.err = 2/(b_zcon.rate+b_ycon.rate)^2*(b_ycon.rate^2*b_zcon.err^2+b_zcon.rate^2*b_ycon.err^2)^1/2;
-	b_cxy.time = (b_xcon.time+b_ycon.time) / 2;
+	b_czy.err = 2/(b_zcon.rate+b_ycon.rate)^2*sqrt(b_ycon.rate^2*b_zcon.err^2+b_zcon.rate^2*b_ycon.err^2);
+	b_czy.time = (b_zcon.time+b_ycon.time) / 2;
 	b_cxz = struct{cons,err,time};
 	b_cxz.cons = (b_xcon.rate-b_zcon.rate)/(b_xcon.rate+b_zcon.rate);
-	b_cxz.err = 2/(b_xcon.rate+b_zcon.rate)^2*(b_zcon.rate^2*b_xcon.err^2+b_xcon.rate^2*b_zcon.err^2)^1/2;
+	b_cxz.err = 2/(b_xcon.rate+b_zcon.rate)^2*sqrt(b_zcon.rate^2*b_xcon.err^2+b_xcon.rate^2*b_zcon.err^2);
 	b_cxz.time = (b_xcon.time+b_zcon.time) / 2;
 	b_czx = struct{cons,err,time};
 	b_czx.cons = (b_zcon.rate-b_xcon.rate)/(b_zcon.rate+b_xcon.rate);
-	b_czx.err = 2/(b_zcon.rate+b_xcon.rate)^2*(b_xcon.rate^2*b_zcon.err^2+b_zcon.rate^2*b_xcon.err^2)^1/2;
+	b_czx.err = 2/(b_zcon.rate+b_xcon.rate)^2*sqrt(b_xcon.rate^2*b_zcon.err^2+b_zcon.rate^2*b_xcon.err^2);
 	b_czx.time = (b_zcon.time+b_xcon.time) / 2;
 	
 	% Good color intervals (color data that uses GTIs)

@@ -81,32 +81,32 @@ define XMM_s_c() {
 	
 	A_cxy = struct{rate,err,time};
 	A_cxy.rate = (xa.rate-ya.rate)/(xa.rate+ya.rate);
-	A_cxy.err = 2/(xa.rate+ya.rate)^2*(ya.rate^2*xa.err^2+xa.rate^2*ya.err^2)^1/2;
+	A_cxy.err = 2/(xa.rate+ya.rate)^2*sqrt(ya.rate^2*xa.err^2+xa.rate^2*ya.err^2);
 	A_cxy.time = ((xa.bin_lo+xa.bin_hi)/2 + (ya.bin_lo+ya.bin_hi)/2) / 2;
 	
 	A_cxz = struct{rate,err,time};
 	A_cxz.rate = (xa.rate-za.rate)/(xa.rate+za.rate);
-	A_cxz.err = 2/(xa.rate+za.rate)^2*(za.rate^2*xa.err^2+xa.rate^2*za.err^2)^1/2;
+	A_cxz.err = 2/(xa.rate+za.rate)^2*sqrt(za.rate^2*xa.err^2+xa.rate^2*za.err^2);
 	A_cxz.time = ((xa.bin_lo+xa.bin_hi)/2 + (za.bin_lo+za.bin_hi)/2) / 2;
 	
 	A_cyz = struct{rate,err,time};
 	A_cyz.rate = (ya.rate-za.rate)/(ya.rate+za.rate);
-	A_cyz.err = 2/(ya.rate+za.rate)^2*(za.rate^2*ya.err^2+ya.rate^2*za.err^2)^1/2;
+	A_cyz.err = 2/(ya.rate+za.rate)^2*sqrt(za.rate^2*ya.err^2+ya.rate^2*za.err^2);
 	A_cyz.time = ((ya.bin_lo+ya.bin_hi)/2 + (za.bin_lo+za.bin_hi)/2) / 2;
 	
 	B_cxy = struct{rate,err,time};
 	B_cxy.rate = (xb.rate-yb.rate)/(xb.rate+yb.rate);
-	B_cxy.err = 2/(xb.rate+yb.rate)^2*(yb.rate^2*xb.err^2+xb.rate^2*yb.err^2)^1/2;
+	B_cxy.err = 2/(xb.rate+yb.rate)^2*sqrt(yb.rate^2*xb.err^2+xb.rate^2*yb.err^2);
 	B_cxy.time = ((xb.bin_lo+xb.bin_hi)/2 + (yb.bin_lo+yb.bin_hi)/2) / 2;
 	
 	B_cxz = struct{rate,err,time};
 	B_cxz.rate = (xb.rate-zb.rate)/(xb.rate+zb.rate);
-	B_cxz.err = 2/(xb.rate+zb.rate)^2*(zb.rate^2*xb.err^2+xb.rate^2*zb.err^2)^1/2;
+	B_cxz.err = 2/(xb.rate+zb.rate)^2*sqrt(zb.rate^2*xb.err^2+xb.rate^2*zb.err^2);
 	B_cxz.time = ((xb.bin_lo+xb.bin_hi)/2 + (zb.bin_lo+zb.bin_hi)/2) / 2;
 	
 	B_cyz = struct{rate,err,time};
 	B_cyz.rate = (yb.rate-zb.rate)/(yb.rate+zb.rate);
-	B_cyz.err = 2/(yb.rate+zb.rate)^2*(zb.rate^2*yb.err^2+yb.rate^2*zb.err^2)^1/2;
+	B_cyz.err = 2/(yb.rate+zb.rate)^2*sqrt(zb.rate^2*yb.err^2+yb.rate^2*zb.err^2);
 	B_cyz.time = ((yb.bin_lo+yb.bin_hi)/2 + (zb.bin_lo+zb.bin_hi)/2) / 2;
 	
 	% Cleaning indices
