@@ -9,8 +9,8 @@ Found by reading the code on 24 December 2026, then checked on the real data on 
 | 1 | **Fixed.** With correct errors, the NuSTAR colours show no significant change (`code/10_color_test.sl`). Saved plots in `figures/nustar/` were made before the fix |
 | 2 | **Confirmed, but small.** Background is only 0.3 to 1.2% of the pn counts. `11_line_tests.sl` subtracts it; the older fits in `06` still do not |
 | 4 | **Probably minor.** The average background is too low for flares to matter much |
-| 5 | **Answered.** Two narrow ionized lines fit better than laor, so laor is not needed. See `results/README.md` |
-| 6 | **Partly explained.** Single fits get stuck. Trying several starting points found much better fits than the recorded ones |
+| 5 | **Mostly answered.** Two narrow ionized lines fit better than laor in both observations. A broad line on top of them is unresolved in 0840920301. See `results/README.md` |
+| 6 | **Partly explained.** Single fits get stuck, so different starting points give different answers. This also affects the covering fraction |
 | 10 | **Harmless for these data.** The time bins of the two detectors line up exactly |
 | 11 | **Fixed** |
 

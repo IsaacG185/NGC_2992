@@ -1,11 +1,11 @@
 % Which iron lines do the XMM pn spectra need?
 % Compares no extra line, two narrow lines (6.7 and 6.97 keV), one wide line, laor, and laor + narrow.
-% Background is subtracted. Every model is tried from 12 starting points, because single fits get stuck.
+% Background is subtracted. Every model is tried from 24 starting points, because single fits get stuck.
 %
 %   line_options(id, tied, "folder");
 %     id    1 = 0840920301, 2 = 0840920201
 %     tied  1 = reflection has the same slope as the power law, 0 = its slope stays frozen at 1.2
-%     The folder must exist. Results are added to results.txt inside it. Takes about 10 minutes.
+%     The folder must exist. Results are added to results.txt inside it. Takes an hour or more.
 
 define bl_log(d, s) { variable f = fopen(d+"/results.txt","a"); () = fputs(s+"\n",f); () = fclose(f); }
 define bl_restore(pars) { variable p; foreach p (pars) set_par(p.name, p.value); }
@@ -34,23 +34,25 @@ define la_lines(kind, e) {
 define line_options(id, tied, dir) {
   variable obs = ["0840920301","0840920201"][id-1], tag = obs + [" free"," tied"][tied];
   variable kind, e, c, k, info, best, pars, start, chi0 = 0, extra;
+  variable kinds = qualifier("kinds", ["none","narrow","wide","laor","laor+narrow"]);
+  () = xspec_abund("wilm");
   XMM_load;
   () = define_back(id, NGC_DATA+"/"+obs+"/pn/bkg_spectra.fits");
   group([id];min_chan=[2:16],bounds=[0.2,0.45,0.8,1.25,1.8,2.45,3.2,4.05,5.0,6.05,7.2,8.45,9.8,11.25,12.8],unit="kev",min_sn=50);
   notice_values([id],0.4,10.;unit="kev");
   exclude(all_data); include([id]);
-  load_par(NGC_REPO+"/results/xmm_iron_lines/"+obs+"_free_none.par"); % starting values
+  load_par(qualifier("start", NGC_REPO+"/results/xmm_iron_lines/first_search/"+obs+"_free_none.par"));
   if (tied) tie("powerlaw(1).PhoIndex","pexmon(1).PhoIndex");
-  start = get_params();
   variable base = "constant(Isis_Active_Dataset)*((tbabs(1))*(tbabs(2))*(TBpcf(2)*powerlaw(1)+pexmon(1)+gaussian(1)+bbody(1)";
-  foreach kind (["none","narrow","wide","laor","laor+narrow"]) {
+  fit_fun(base+"))"); start = get_params();
+  foreach kind (kinds) {
     extra = "";
     if (is_substr(kind,"narrow")) extra += "+gaussian(2)+gaussian(3)";
     if (is_substr(kind,"wide")) extra += "+gaussian(4)";
     if (is_substr(kind,"laor")) extra += "+laor(1)";
     fit_fun(base+extra+"))");
     best = NULL;
-    foreach e ([6.4, 6.7]) foreach c ([0.6, 0.9]) foreach k ([0.2, 0.5, 1.2]) {
+    foreach e ([6.4, 6.7]) foreach c ([0.35, 0.6, 0.9]) foreach k ([0.06, 0.2, 0.5, 1.2]) {
       la_restore(start); la_lines(kind, e);
       set_par("TBpcf(2).pcf",c); set_par("bbody(1).kT",k);
       info = bl_fit(["lmdif","lmdif"]);

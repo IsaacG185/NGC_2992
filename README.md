@@ -12,9 +12,11 @@ Preliminary, as of 30 December 2026.
 
 - **NuSTAR:** the brightness varies significantly within both observations. The colours show no significant
   change. Earlier plots suggested one because their error bars were too small.
-- **XMM-Newton:** two narrow lines from highly ionized iron (Fe XXV at 6.7 keV, Fe XXVI at 6.97 keV) fit better
-  than a broad relativistic line, in both observations. See `results/`.
-- **Still open:** the covering fraction and the soft excess both depend on the model, so do not quote them yet.
+- **XMM-Newton iron lines:** two narrow lines from highly ionized iron (Fe XXV at 6.7 keV, Fe XXVI at 6.97 keV) improve
+  the fit in both observations, and do better than a broad relativistic line. 0840920301 still improves somewhat
+  when a broad line is added as well, but its energy is not pinned down, so it is not a detection. See `results/`.
+- **Not settled:** the covering fraction. Fits near 30% and near 85% both exist, and the 30% ones are better. The soft
+  excess temperature changes with it (0.06 or 1.2 keV). Do not quote either yet.
 
 ## Start here
 
