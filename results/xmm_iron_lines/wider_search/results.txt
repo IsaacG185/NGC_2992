@@ -1,0 +1,17 @@
+STARTED
+0840920201 tied narrow      chi2=290.7 bins=208 free=12 better by -290.7  pcf=0.28 kT=0.06 slope=1.86 n6.7=9.2e-06 n6.97=9.0e-06
+0840920201 tied DONE
+0840920301 tied narrow      chi2=255.4 bins=203 free=12 better by -255.4  pcf=0.32 kT=0.06 slope=1.79 n6.7=6.1e-06 n6.97=8.0e-06
+0840920301 tied DONE
+0840920301 tied laor+narrow chi2=235.0 bins=203 free=15 better by -235.0  pcf=0.36 kT=0.06 slope=1.73 E=6.00 Index=6.77 norm=2.7e-04 n6.7=9.5e-06 n6.97=1.1e-05
+0840920301 tied DONE
+0840920201 tied laor+narrow chi2=286.6 bins=208 free=15 better by -286.6  pcf=0.24 kT=0.06 slope=1.82 E=6.78 Index=9.61 norm=2.3e-04 n6.7=1.1e-05 n6.97=1.0e-05
+0840920201 tied DONE
+0840920201 tied none        chi2=323.4 bins=208 free=10 better by 0.0  pcf=0.28 kT=0.06 slope=1.86
+0840920201 tied DONE
+0840920301 tied none        chi2=278.4 bins=203 free=10 better by 0.0  pcf=0.31 kT=0.06 slope=1.78
+0840920301 tied DONE
+0840920201 tied laor        chi2=323.3 bins=208 free=13 better by -323.3  pcf=0.27 kT=0.06 slope=1.85 E=6.00 Index=9.77 norm=2.0e-05
+0840920201 tied DONE
+0840920301 tied laor        chi2=265.7 bins=203 free=13 better by -265.7  pcf=0.32 kT=0.06 slope=1.77 E=6.74 Index=4.77 norm=9.2e-05
+0840920301 tied DONE
