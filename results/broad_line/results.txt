@@ -1,0 +1,25 @@
+STARTED
+0840920201 tied none        chi2=342.1 bins=208 free=10 better by 0.0  pcf=0.77 kT=1.17 slope=1.73
+0840920201 free none        chi2=346.5 bins=208 free=10 better by 0.0  pcf=0.76 kT=1.26 slope=1.74
+0840920301 free none        chi2=262.2 bins=203 free=10 better by 0.0  pcf=0.70 kT=1.49 slope=1.71
+0840920301 tied none        chi2=258.5 bins=203 free=10 better by 0.0  pcf=0.70 kT=1.41 slope=1.70
+0840920201 tied narrow      chi2=293.3 bins=208 free=12 better by 48.8  pcf=0.79 kT=1.08 slope=1.71 n6.7=1.2e-05 n6.97=1.1e-05
+0840920201 free narrow      chi2=293.0 bins=208 free=12 better by 53.5  pcf=0.79 kT=1.14 slope=1.72 n6.7=1.2e-05 n6.97=1.2e-05
+0840920301 free narrow      chi2=227.5 bins=203 free=12 better by 34.7  pcf=0.71 kT=1.31 slope=1.69 n6.7=8.1e-06 n6.97=9.9e-06
+0840920301 tied narrow      chi2=227.2 bins=203 free=12 better by 31.3  pcf=0.72 kT=1.24 slope=1.68 n6.7=7.5e-06 n6.97=9.5e-06
+0840920201 free wide        chi2=290.1 bins=208 free=13 better by 56.4  pcf=0.79 kT=1.14 slope=1.72 E=6.78 width=0.11
+0840920201 tied wide        chi2=290.4 bins=208 free=13 better by 51.7  pcf=0.79 kT=1.08 slope=1.71 E=6.78 width=0.11
+0840920301 free wide        chi2=237.5 bins=203 free=13 better by 24.7  pcf=0.71 kT=1.32 slope=1.69 E=6.75 width=0.18
+0840920301 tied wide        chi2=236.7 bins=203 free=13 better by 21.8  pcf=0.71 kT=1.25 slope=1.68 E=6.76 width=0.18
+0840920201 free laor        chi2=309.9 bins=208 free=13 better by 36.6  pcf=0.79 kT=1.07 slope=1.70 E=6.52 Index=2.00 norm=5.3e-05
+0840920201 tied laor        chi2=309.9 bins=208 free=13 better by 32.1  pcf=0.79 kT=1.03 slope=1.70 E=6.53 Index=2.00 norm=4.9e-05
+0840920301 free laor        chi2=240.1 bins=203 free=13 better by 22.1  pcf=0.72 kT=1.13 slope=1.66 E=6.35 Index=2.60 norm=6.0e-05
+0840920301 tied laor        chi2=240.3 bins=203 free=13 better by 18.1  pcf=0.72 kT=1.09 slope=1.66 E=6.36 Index=2.59 norm=5.4e-05
+0840920201 free laor+narrow chi2=292.6 bins=208 free=15 better by 53.9  pcf=0.93 kT=0.22 slope=1.77 E=6.83 Index=8.45 norm=3.4e-04 n6.7=1.4e-05 n6.97=1.3e-05
+0840920201 free DONE
+0840920201 tied laor+narrow chi2=289.2 bins=208 free=15 better by 52.8  pcf=0.92 kT=0.22 slope=1.77 E=6.83 Index=9.04 norm=3.3e-04 n6.7=1.3e-05 n6.97=1.2e-05
+0840920201 tied DONE
+0840920301 free laor+narrow chi2=225.9 bins=203 free=15 better by 36.4  pcf=0.72 kT=1.21 slope=1.67 E=6.00 Index=2.87 norm=2.5e-05 n6.7=7.1e-06 n6.97=1.1e-05
+0840920301 free DONE
+0840920301 tied laor+narrow chi2=225.2 bins=203 free=15 better by 33.2  pcf=0.71 kT=1.88 slope=1.73 E=7.00 Index=10.00 norm=3.0e-04 n6.7=7.9e-06 n6.97=9.8e-06
+0840920301 tied DONE
