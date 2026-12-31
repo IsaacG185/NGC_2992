@@ -14,5 +14,4 @@ define legend(){
 	vmessage("any errors with plotting colors, run pg_color");
 }
 
-vmessage(" project_code.isis loaded successfully");
-vmessage(" gisaacNGC2992.sh loaded successfully.");
+vmessage(" NGC 2992 project loaded.");

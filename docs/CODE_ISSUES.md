@@ -1,7 +1,20 @@
 # Known problems in the code
 
-Found by reading the code on 24 December 2026. **None of these are fixed yet**, so results still match
-the original code. Nothing was run on the real data. Items 1 and 10 were also checked by running S-Lang on test numbers.
+Found by reading the code on 24 December 2026, then checked on the real data on 30 December.
+
+**What has changed since:**
+
+| # | Status |
+|---|---|
+| 1 | **Fixed.** With correct errors, the NuSTAR colours show no significant change (`code/10_color_test.sl`). Saved plots in `figures/nustar/` were made before the fix |
+| 2 | **Confirmed, but small.** Background is only 0.3 to 1.2% of the pn counts. `11_line_tests.sl` subtracts it; the older fits in `06` still do not |
+| 4 | **Probably minor.** The average background is too low for flares to matter much |
+| 5 | **Answered.** Two narrow ionized lines fit better than laor, so laor is not needed. See `results/README.md` |
+| 6 | **Partly explained.** Single fits get stuck. Trying several starting points found much better fits than the recorded ones |
+| 10 | **Harmless for these data.** The time bins of the two detectors line up exactly |
+| 11 | **Fixed** |
+
+Everything else below is still open. The text describes each problem as it was first found.
 
 ## Could change results: take these to Dr. Nowak
 
@@ -73,4 +86,3 @@ centres as start and stop. That includes unselected time between them and drops 
 - **Line label.** The 0.514 keV line is labelled Ni Ka, but Ni Ka is near 7.5 keV.
 - **Titles.** `90501523002` should be `90501623002` (8 places); `0830920...` should be `0840920...` (2 places).
 - **Chandra.** The to-do list says id 4304; the saved plot says TGCat 4280. Confirm the ObsID.
-- **Duplicate.** `need_To_Add` (`iron_Broad_Emission`) is the same model as `XMM_A_adj2`, so it was not added.

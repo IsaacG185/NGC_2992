@@ -1,4 +1,6 @@
-% Is a color constant in time? Weighted mean, then chi-squared against it.
+% Do the NuSTAR colours change over time?  Run:  color_tests;
+% A reduced value near 1 means the changes are consistent with noise.
+
 define color_test(name, x, e) {
   variable w = 1/e^2, m = sum(x*w)/sum(w), n = length(x);
   variable c = sum((x-m)^2*w), a = sum(x)/n;

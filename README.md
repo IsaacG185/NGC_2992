@@ -2,25 +2,39 @@
 
 Isaac Gutierrez, with Dr. Michael Nowak (Washington University in St. Louis).
 
-NGC 2992 is a Seyfert galaxy. The project began as a reanalysis of the iron K lines reported by
-Marinucci et al. 2020 (MNRAS 496, 3412) and now includes the soft excess, obscuration and variability.
+NGC 2992 is a Seyfert galaxy. This project studies its iron emission lines, soft X-ray excess, obscuration
+and variability with NuSTAR and XMM-Newton. It began as a reanalysis of
+[Marinucci et al. 2020](https://academic.oup.com/mnras/article/496/3/3412/5857190) (MNRAS 496, 3412).
+
+## Results so far
+
+Preliminary, as of 30 December 2026.
+
+- **NuSTAR:** the brightness varies significantly within both observations. The colours show no significant
+  change. Earlier plots suggested one because their error bars were too small.
+- **XMM-Newton:** two narrow lines from highly ionized iron (Fe XXV at 6.7 keV, Fe XXVI at 6.97 keV) fit better
+  than a broad relativistic line, in both observations. See `results/`.
+- **Still open:** the covering fraction and the soft excess both depend on the model, so do not quote them yet.
 
 ## Start here
 
 On tiberius:
 
-    ./check_data.sh        # are the data files where the code expects them?
     ./start_isis.sh        # opens ISIS with every project function loaded
 
-Then type a function name at the `isis>` prompt, for example `figure32;` or `XMM_A_adj1;`.
-If a path changes, edit `config.sl`. It is the only file with data paths in it.
+Then type a function name at the `isis>` prompt, for example `figure32;` or `color_tests;`.
 
-| If you want to... | Open |
+| Folder | What is in it |
 |---|---|
-| Learn ISIS and what Dr. Nowak's library does | `docs/ISIS_AND_LIBRARIES.md` |
-| See known problems in the code, most important first | `docs/CODE_ISSUES.md` |
-| Follow the summer 2025 analysis step by step | `docs/summer_2025_writeup.txt` |
-| See current tasks | `notes/spring_2026_to_do.txt` |
+| `code/` | All analysis code, numbered in the order it is used |
+| `data/` | Extracted spectra, light curves and responses |
+| `results/` | Saved fits, with a guide to what each one is |
+| `figures/` | Saved plots, by mission |
+| `docs/` | Guides, known issues, the summer 2025 write-up, and `notes/` |
+| `reproduce/` | Scripts to rebuild the data from the raw files, and processing logs |
+| `presentations/` | Proposal, abstracts and posters |
+
+If a path changes, edit `config.sl`. It is the only file with data paths in it.
 
 ## Observations
 
@@ -30,15 +44,11 @@ If a path changes, edit `config.sl`. It is the only file with data paths in it.
 | NuSTAR | 60160371002 | `obB`, or prefix `b_` | orange (8) |
 | XMM-Newton | 0840920301 | `A`, `_a`, `301` | purple (12) |
 | XMM-Newton | 0840920201 | `B`, `_b`, `201` | green (17) |
-| Chandra HETG | to be confirmed | none yet | none yet |
 
-The XMM colour figures (33-41) use blue and orange instead of purple and green.
-The full data live on tiberius in `/man1/gisaac/NGC_2992/Extracted_Data`, and the code reads them from there.
-Copies of the small finished files (spectra, light curves, responses) are in `data/extracted`.
+The XMM colour figures (33-41) use blue and orange instead of purple and green. The full data live on tiberius in
+`/man1/gisaac/NGC_2992/Extracted_Data`, and the code reads them from there.
 
 ## Code
-
-`ngc2992.sl` loads these in order. Together they are the old `project_code.isis`.
 
 | File | Contents |
 |---|---|
@@ -52,21 +62,13 @@ Copies of the small finished files (spectra, light curves, responses) are in `da
 | `07_rgs_lines.sl` | RGS spectra and emission-line fits |
 | `08_in_progress.sl` | Fe XVIII and soft excess, unfinished |
 | `09_utils.sl` | `legend` |
+| `10_color_test.sl` | `color_tests`: do the NuSTAR colours really change? |
+| `11_line_tests.sl` | `line_options`: which iron lines do the XMM spectra need? |
 
-## Other folders
+## Good to know
 
-| Folder | Contents |
-|---|---|
-| `docs/` | Guides, setup, extraction and the summer 2025 write-up |
-| `notes/` | Working notes and to-do lists |
-| `figures/` | Saved plots, by mission |
-| `presentations/` | Proposal, abstracts, posters |
-| `references/` | ISIS manual, XMM handbook, Marinucci 2020 |
-| `external/isisscripts/` | Copy of the library. The code loads the server's copy, not this one |
-| `archive/` | Original files that were split, replaced or duplicated |
-
-## Habits that keep this tidy
-
-- Sort new work by topic, not by semester. Git already records the dates.
-- Save every fit you may quote, with `save_par("results/NAME.par");`, and commit it.
-- When a model changes, give it a new name. Do not reuse `adj1`.
+- `docs/ISIS_AND_LIBRARIES.md` explains ISIS and Dr. Nowak's library. `docs/CODE_ISSUES.md` lists known problems.
+- The isisscripts library is not copied here. The code loads the one on tiberius. The version used was
+  `504a51a` (built 2025-08-05).
+- Older files, including the original single-file code, are in the Git tag `before-cleanup`.
+- Save any fit you may quote in `results/`, and give a changed model a new name.

@@ -1,0 +1,10 @@
+# Temporary files ISIS leaves behind during conf_loop
+*.par.[0-9]*
+*.conf.[0-9]*
+*.parpar.[0-9]*
+*.parconf.[0-9]*
+# Editor and system files
+*~
+\#*#
+.DS_Store
+data_listing.txt

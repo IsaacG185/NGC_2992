@@ -8,7 +8,7 @@ The following must be installed on your system. Instructions are detailed below,
     - SAOImageDS9: https://sites.google.com/cfa.harvard.edu/saoimageds9
 	- Interactive Spectral Interpretation System (ISIS): https://space.mit.edu/cxc/isis/install.html
 	- HEASOFT: https://heasarc.gsfc.nasa.gov/docs/software/lheasoft/index.html
-	- Isisscripts: http://www.sternwarte.uni-erlangen.de/isis/ (a copy is provided in the "Scripts" subdirectory)
+	- Isisscripts: http://www.sternwarte.uni-erlangen.de/isis/
 	- XMSAS: https://www.cosmos.esa.int/web/xmm-newton/download-and-install-sas
 
     --INSTALLING SAOImageDS9--

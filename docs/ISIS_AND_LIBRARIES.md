@@ -8,7 +8,7 @@
 | **S-Lang** | The language you type inside ISIS. `%` starts a comment | Comes with ISIS |
 | **XSPEC models** | `tbabs`, `powerlaw`, `pexmon`, `laor` and so on, borrowed by ISIS | Loaded by Dr. Nowak's setup script |
 | **isisscripts** | About 1,000 extra ISIS functions from Remeis Observatory and MIT | `/man1/PACKAGES/isisscripts` |
-| **src/Mike** | Dr. Nowak's own part of isisscripts, and the only part your code uses directly | `external/isisscripts/src/Mike` |
+| **src/Mike** | Dr. Nowak's own part of isisscripts, and the only part your code uses directly | `/man1/PACKAGES/isisscripts/src/Mike` |
 | **HEASoft, SAS, ds9** | Run before ISIS, to turn raw data into spectra and light curves | tiberius |
 
 You do not need to install anything to work on tiberius. `start_isis.sh` sets up all of it.
@@ -81,6 +81,6 @@ Declare `lo` and `hi` first with `variable lo, hi;`.
 ## Further reading
 
 - Dr. Nowak's introduction for XSPEC users: http://space.mit.edu/home/mnowak/isis_vs_xspec/
-- ISIS documentation: https://space.mit.edu/cxc/isis/docs.html
-- `references/ISIS Manual.pdf`
+- ISIS documentation and manual: https://space.mit.edu/cxc/isis/docs.html
+- XMM-Newton handbook: https://xmm-tools.cosmos.esa.int/external/xmm_user_support/documentation/uhb/
 - To install ISIS on your own computer: https://space.mit.edu/cxc/isis/install.html. It needs HEASoft first.

@@ -32,8 +32,8 @@ Unzip the XMM ODF files after downloading.
 
 ## Not reproducible yet
 
-- **These two processing scripts have not been run on real data.** They repeat the recorded commands. Run
-  each once into a new folder and compare with `data/extracted` before relying on them.
+- **Checked for one observation so far.** Rerunning NuSTAR 60160371002 from the raw files (December 2026) gave the
+  same exposure times and source counts within 0.1%. NuSTAR 90501623002 and both XMM observations have not been rerun.
 - **NuSTAR calibration version** used in June 2025 is not written down. Newer calibration gives slightly
   different files. The processed files' headers may record it.
 - **Saved fits and the code do not match for some XMM models.** See `docs/CODE_ISSUES.md`, item 6.
